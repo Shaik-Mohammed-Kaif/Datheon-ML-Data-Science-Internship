@@ -1,90 +1,166 @@
-# Datheon-ML-Data-Science-Internship
-Machine Learning and Data Science Internship Projects – Datheon
 
-# 🌸 DATHEON — Iris Classification & Data Intelligence Platform
+<div align="center">
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/DATHEON-AI%20%26%20Data%20Science-17243A?style=for-the-badge](https://img.shields.io/badge/DATHEON-AI%20%26%20Data%20Science-17243A?style=for-the-badge)" alt="Datheon"/>   \<img src="[https://img.shields.io/badge/Project-Machine%20Learning-D6B56D?style=for-the-badge](https://img.shields.io/badge/Project-Machine%20Learning-D6B56D?style=for-the-badge)" alt="Machine Learning"/>   \<img src="[https://img.shields.io/badge/Status-Project%20Showcase-7356A8?style=for-the-badge](https://img.shields.io/badge/Status-Project%20Showcase-7356A8?style=for-the-badge)" alt="Project Status"/> \</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0F14,50:374151,100:111827&text=DATHEON&fontColor=F9FAFB&fontSize=65&fontAlignY=38&desc=Iris%20Classification%20%7C%20Data%20Intelligence%20Platform&descAlignY=58&animation=fadeIn" width="100%" alt="DATHEON animated header"/>
 
-\<p align="center">   \<b>A Complete Machine Learning & Data Science Project\</b>   \<br/>   Data Analysis · Data Cleaning · Exploratory Data Analysis · Classification · Model Evaluation · Interactive Dashboards \</p>
+<img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=20&duration=3000&pause=900&color=9CA3AF&center=true&vCenter=true&width=800&lines=Turning+Data+Into+Intelligence.;Data+Science+%7C+Machine+Learning+%7C+Analytics;From+Data+Exploration+to+Intelligent+Predictions." alt="Animated title"/>
 
-\<p align="center">   \<a href="[https://datheon-iris-classification.streamlit.app/](https://datheon-iris-classification.streamlit.app/)">\<b>🚀 Launch Classification App\</b>\</a>   \&nbsp; • \&nbsp;   \<a href="[https://datheon-iris-analytics-studio.streamlit.app/](https://datheon-iris-analytics-studio.streamlit.app/)">\<b>📊 Launch Analytics Studio\</b>\</a>   \&nbsp; • \&nbsp;   \<a href="[https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/)">\<b>🌐 Open Web Dashboard\</b>\</a> \</p>
+<br>
 
----
+**An End-to-End Machine Learning & Data Science Project**
 
-## 📌 Project Overview
+<br>
 
-**DATHEON — Iris Classification & Data Intelligence Platform** is an end-to-end Machine Learning and Data Science project developed as part of the Datheon Machine Learning & Data Science Internship.
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org/)
+[![Machine Learning](https://img.shields.io/badge/Machine-Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship)
 
-The project demonstrates a complete analytical workflow, beginning with raw dataset inspection and data preprocessing, followed by Exploratory Data Analysis (EDA), statistical investigation, machine learning model development, classification evaluation and interactive dashboard presentation.
+<br>
 
-The objective is to transform a structured Iris dataset into meaningful analytical insights and build a classification solution capable of distinguishing three Iris species using their numerical measurements.
+[🚀 Classification App](https://datheon-iris-classification.streamlit.app/) ·
+[📊 Analytics Studio](https://datheon-iris-analytics-studio.streamlit.app/) ·
+[🌐 Main Dashboard](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/) ·
+[🎬 Presentation](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/deck.html)
 
-The project combines Python-based data science workflows, Jupyter Notebook experimentation, machine learning techniques and interactive web-based dashboards.
-
-## 🌐 Live Applications & Project Showcase
-
-Explore the deployed applications and project presentations.
-
-| Platform                     | Description                            | Live Link                                                                                                   |
-| ---------------------------- | -------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Streamlit Classification App | Interactive classification application | [Launch App ↗](https://datheon-iris-classification.streamlit.app/)                                          |
-| Streamlit Analytics Studio   | Interactive analytics dashboard        | [Launch Studio ↗](https://datheon-iris-analytics-studio.streamlit.app/)                                     |
-| GitHub Pages Dashboard       | Main HTML dashboard                    | [Open Dashboard ↗](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/)               |
-| GitHub Pages Main View       | Additional dashboard page              | [Open Main Dashboard ↗](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/main.html) |
-| Project Presentation         | HTML-based presentation deck           | [View Presentation ↗](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/deck.html)   |
-
-> Deployment note: These links are the project URLs supplied by the developer. Availability and current deployment status may change.
+</div>
 
 ---
 
-## 🎯 Project Objectives
+<h2 align="center">📌 Project Overview</h2>
 
-- Understand the structure and characteristics of the Iris dataset.
-- Perform systematic data loading and inspection.
-- Identify data quality issues.
-- Apply appropriate data cleaning and preprocessing techniques.
-- Perform Exploratory Data Analysis.
-- Understand relationships between numerical features.
-- Investigate species-wise statistical differences.
-- Train and evaluate classification algorithms.
-- Compare machine learning model performance.
-- Interpret classification results.
-- Present analytical findings through interactive dashboards.
+<p align="center">
+<strong>DATHEON — Iris Classification & Data Intelligence Platform</strong> is an end-to-end Machine Learning and Data Science project developed as part of the Datheon Machine Learning & Data Science Internship.
+</p>
 
-## 🌺 Dataset Overview
+<p align="center">The project demonstrates a structured analytical workflow covering:</p>
 
-The project focuses on the Iris flower classification problem.
+<div align="center">
 
-The dataset contains four numerical input features and a target variable representing the flower species.
+Data Loading and Inspection · Data Quality Assessment · Data Cleaning and Preprocessing
 
-### Input Features
+Exploratory Data Analysis (EDA) · Statistical Analysis · Machine Learning Model Development
 
-| Feature      | Description         |
-| ------------ | ------------------- |
-| Sepal Length | Length of the sepal |
-| Sepal Width  | Width of the sepal  |
-| Petal Length | Length of the petal |
-| Petal Width  | Width of the petal  |
+Classification and Model Evaluation · Interactive Dashboard Development · Web Application Deployment
 
-### Target Classes
+</div>
 
-- Iris Setosa
-- Iris Versicolor
-- Iris Virginica
-
-**Problem Type:** Supervised Machine Learning
-
-**Task:** Multi-class Classification
-
-**Input:** Four numerical flower measurements
-
-**Output:** Predicted Iris species
+<p align="center">
+The primary objective is to analyze Iris flower measurements and develop machine learning models capable of classifying three Iris species.
+</p>
 
 ---
 
-## 🧠 Project Workflow
+<h2 align="center">🌐 Live Applications & Project Links</h2>
 
-The project follows a structured Data Science lifecycle.
+<table align="center">
+<tr>
+<th align="center">Platform</th>
+<th align="center">Project</th>
+<th align="center">Access</th>
+</tr>
+<tr>
+<td align="center">Streamlit</td>
+<td align="center">Iris Classification Application</td>
+<td align="center"><a href="https://datheon-iris-classification.streamlit.app/">Launch ↗</a></td>
+</tr>
+<tr>
+<td align="center">Streamlit</td>
+<td align="center">Iris Analytics Studio</td>
+<td align="center"><a href="https://datheon-iris-analytics-studio.streamlit.app/">Launch ↗</a></td>
+</tr>
+<tr>
+<td align="center">GitHub Pages</td>
+<td align="center">Main Dashboard</td>
+<td align="center"><a href="https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/">Open ↗</a></td>
+</tr>
+<tr>
+<td align="center">GitHub Pages</td>
+<td align="center">Additional Dashboard</td>
+<td align="center"><a href="https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/main.html">Open ↗</a></td>
+</tr>
+<tr>
+<td align="center">GitHub Pages</td>
+<td align="center">HTML Presentation Deck</td>
+<td align="center"><a href="https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/deck.html">View ↗</a></td>
+</tr>
+<tr>
+<td align="center">GitHub</td>
+<td align="center">Source Repository</td>
+<td align="center"><a href="https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship">Explore ↗</a></td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">🎯 Project Objectives</h2>
+
+<div align="center">
+
+<table align="center">
+<tr><th align="center">No.</th><th align="center">Objective</th></tr>
+<tr><td align="center">01</td><td align="center">Understand the Iris dataset and its structure</td></tr>
+<tr><td align="center">02</td><td align="center">Inspect data types, records and feature distributions</td></tr>
+<tr><td align="center">03</td><td align="center">Identify potential data quality issues</td></tr>
+<tr><td align="center">04</td><td align="center">Perform appropriate data cleaning and preprocessing</td></tr>
+<tr><td align="center">05</td><td align="center">Explore statistical relationships between features</td></tr>
+<tr><td align="center">06</td><td align="center">Compare measurements across Iris species</td></tr>
+<tr><td align="center">07</td><td align="center">Train supervised classification algorithms</td></tr>
+<tr><td align="center">08</td><td align="center">Evaluate models using appropriate performance metrics</td></tr>
+<tr><td align="center">09</td><td align="center">Interpret classification results</td></tr>
+<tr><td align="center">10</td><td align="center">Present analytical findings through interactive dashboards</td></tr>
+</table>
+
+</div>
+
+---
+
+<h2 align="center">🌺 Dataset Overview</h2>
+
+<p align="center">The project focuses on the Iris flower classification dataset.</p>
+
+<h3 align="center">Input Features</h3>
+
+<table align="center">
+<tr>
+<th align="center">Feature</th>
+<th align="center">Description</th>
+</tr>
+<tr><td align="center">Sepal Length</td><td align="center">Length of the sepal</td></tr>
+<tr><td align="center">Sepal Width</td><td align="center">Width of the sepal</td></tr>
+<tr><td align="center">Petal Length</td><td align="center">Length of the petal</td></tr>
+<tr><td align="center">Petal Width</td><td align="center">Width of the petal</td></tr>
+</table>
+
+<h3 align="center">🌸 Target Classes</h3>
+
+<div align="center">
+
+<table align="center">
+<tr>
+<td align="center">🌸<br><strong>Iris Setosa</strong></td>
+<td align="center">🌼<br><strong>Iris Versicolor</strong></td>
+<td align="center">🌺<br><strong>Iris Virginica</strong></td>
+</tr>
+</table>
+
+</div>
+
+<h3 align="center">Dataset Properties</h3>
+
+<table align="center">
+<tr><th align="center">Property</th><th align="center">Description</th></tr>
+<tr><td align="center">Problem Type</td><td align="center">Supervised Machine Learning</td></tr>
+<tr><td align="center">Learning Task</td><td align="center">Multi-class Classification</td></tr>
+<tr><td align="center">Input Variables</td><td align="center">4 Numerical Features</td></tr>
+<tr><td align="center">Target Variable</td><td align="center">Iris Species</td></tr>
+<tr><td align="center">Output</td><td align="center">Predicted Species</td></tr>
+</table>
+
+---
+
+<h2 align="center">🧠 End-to-End Project Workflow</h2>
 
 ```mermaid
 flowchart TD
@@ -98,146 +174,210 @@ flowchart TD
     H --> I["Model Evaluation"]
     I --> J["Classification Insights"]
     J --> K["Interactive Dashboards"]
-    K --> L["Project Deployment"]
+    K --> L["Cloud Deployment"]
 
-    style A fill:#233047,color:#fff
-    style K fill:#7356A8,color:#fff
-    style L fill:#D6B56D,color:#17243A
+    style A fill:#233047,color:#ffffff
+    style F fill:#7356A8,color:#ffffff
+    style I fill:#D6B56D,color:#17243A
+    style L fill:#233047,color:#ffffff
 ```
 
-## 📚 Jupyter Notebook Modules
+---
 
-The project is organized into dedicated notebooks to make the learning and analytical workflow reproducible.
+<h2 align="center">📚 Jupyter Notebook Modules</h2>
 
-| Notebook | Module                     | Purpose                                   |
-| -------- | -------------------------- | ----------------------------------------- |
-| 01       | Data Loading & Inspection  | Load dataset and understand its structure |
-| 02       | Data Cleaning & Inspection | Examine and prepare the dataset           |
-| 03       | Exploratory Data Analysis  | Perform statistical and visual analysis   |
-| 04       | Classification Modeling    | Train and evaluate classification models  |
+<table align="center">
+<tr>
+<th align="center">Notebook</th>
+<th align="center">Module</th>
+<th align="center">Description</th>
+</tr>
+<tr>
+<td align="center">01</td>
+<td align="center">Data Loading & Inspection</td>
+<td align="center">Load and inspect the dataset</td>
+</tr>
+<tr>
+<td align="center">02</td>
+<td align="center">Data Cleaning & Inspection</td>
+<td align="center">Examine and prepare data</td>
+</tr>
+<tr>
+<td align="center">03</td>
+<td align="center">Exploratory Data Analysis</td>
+<td align="center">Perform statistical and visual analysis</td>
+</tr>
+<tr>
+<td align="center">04</td>
+<td align="center">Classification Modeling</td>
+<td align="center">Train and evaluate ML models</td>
+</tr>
+</table>
 
-Explore the notebooks:
+<div align="center">
 
-[📂 Open Jupyter Notebook Project](https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship/tree/main/Task-01-Iris-Classification/Jupyter-Notebook-Iris-Project)
+📂 **[Explore Jupyter Notebooks](https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship/tree/main/Task-01-Iris-Classification/Jupyter-Notebook-Iris-Project)**
 
-## 📊 Exploratory Data Analysis
-
-The EDA workflow investigates the statistical characteristics and relationships within the dataset.
-
-Analysis areas include:
-
-- Dataset structure and dimensions.
-- Feature distributions.
-- Species-wise comparisons.
-- Histograms.
-- Box plots.
-- Pairwise feature relationships.
-- Scatter plot analysis.
-- Correlation analysis.
-- Descriptive statistics.
-- IQR-based outlier screening.
-
-### Key Analytical Questions
-
-1. Which features help distinguish the three species?
-2. How do sepal and petal measurements vary by species?
-3. Which features have stronger relationships?
-4. Are there potential outliers?
-5. Which features show overlapping distributions?
-
-## 🤖 Machine Learning & Classification
-
-The classification workflow investigates multiple supervised learning algorithms.
-
-The modeling notebook defines the following baseline classifiers:
-
-| Algorithm              | Category                     |
-| ---------------------- | ---------------------------- |
-| Logistic Regression    | Linear Classification        |
-| Decision Tree          | Tree-Based Learning          |
-| K-Nearest Neighbors    | Distance-Based Learning      |
-| Support Vector Machine | Margin-Based Classification  |
-| Random Forest          | Ensemble Learning            |
-| Gaussian Naive Bayes   | Probabilistic Classification |
-| Gradient Boosting      | Ensemble Learning            |
-
-The modeling workflow includes:
-
-- Stratified train-test splitting.
-- 5-fold stratified cross-validation.
-- Baseline model comparison.
-- Hyperparameter tuning on selected models.
-- Classification evaluation.
-- Model selection using cross-validation Macro F1.
-
-**Model selection principle:** The notebook's intended selection criterion is cross-validation Macro F1. The best-performing model must be determined from the executed results, not assumed in advance.
-
-### Evaluation Metrics
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Macro F1-score
-- Confusion Matrix
-- Classification Report
-
-> Actual evaluation values should be taken from the executed model outputs. This README intentionally does not publish unverified performance metrics.
+</div>
 
 ---
 
-## 📈 Interactive Dashboard Ecosystem
+<h2 align="center">📊 Exploratory Data Analysis</h2>
 
-The project includes Streamlit applications and static web dashboard pages to present the work through different interfaces.
+<p align="center">The EDA workflow covers:</p>
 
-### 1. Streamlit — Classification Application
+<div align="center">
 
-[🚀 Open Classification Application](https://datheon-iris-classification.streamlit.app/)
+Dataset Dimensions and Structure · Numerical Feature Distributions
 
-An interactive application for the Iris classification project.
+Histograms · Box Plots · Species-wise Feature Comparisons
 
-### 2. Streamlit — Analytics Studio
+Pairwise Scatter Plots · Correlation Analysis
 
-[📊 Open Analytics Studio](https://datheon-iris-analytics-studio.streamlit.app/)
+Descriptive Statistics · IQR-based Outlier Screening
 
-An additional Streamlit application for the project's analytics experience.
+</div>
 
-### 3. Web Dashboard
+<h3 align="center">Analytical Questions</h3>
 
-[🌐 Open Main Dashboard](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/)
-
-### 4. Additional Dashboard View
-
-[📊 Open Main HTML View](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/main.html)
-
-### 5. HTML Project Presentation
-
-[🎬 Open Presentation Deck](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/deck.html)
-
----
-
-## 🛠️ Technology Stack
-
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
-
-| Technology       | Application                               |
-| ---------------- | ----------------------------------------- |
-| Python           | Core programming                          |
-| Jupyter Notebook | Interactive analysis and experimentation  |
-| Pandas           | Data manipulation and cleaning            |
-| NumPy            | Numerical computation                     |
-| Matplotlib       | Data visualization                        |
-| Seaborn          | Statistical visualization                 |
-| Scikit-learn     | Machine learning and model evaluation     |
-| Streamlit        | Interactive web applications              |
-| Plotly           | Interactive charts, where used            |
-| Joblib           | Model serialization, where used           |
-| Git & GitHub     | Version control and project hosting       |
-| GitHub Pages     | Static dashboard and presentation hosting |
+<table align="center">
+<tr><th align="center">No.</th><th align="center">Analytical Question</th></tr>
+<tr><td align="center">01</td><td align="center">Which features help distinguish Iris species?</td></tr>
+<tr><td align="center">02</td><td align="center">How do sepal and petal measurements vary?</td></tr>
+<tr><td align="center">03</td><td align="center">Which features have stronger relationships?</td></tr>
+<tr><td align="center">04</td><td align="center">Are potential outliers present?</td></tr>
+<tr><td align="center">05</td><td align="center">Which measurements show overlapping distributions?</td></tr>
+</table>
 
 ---
 
-## 📁 Repository Structure
+<h2 align="center">🤖 Machine Learning & Classification</h2>
+
+<p align="center">The modeling notebook defines the following baseline classifiers:</p>
+
+<table align="center">
+<tr><th align="center">Algorithm</th><th align="center">Category</th></tr>
+<tr><td align="center">Logistic Regression</td><td align="center">Linear Classification</td></tr>
+<tr><td align="center">Decision Tree</td><td align="center">Tree-Based Learning</td></tr>
+<tr><td align="center">K-Nearest Neighbors</td><td align="center">Distance-Based Learning</td></tr>
+<tr><td align="center">Support Vector Machine</td><td align="center">Margin-Based Classification</td></tr>
+<tr><td align="center">Random Forest</td><td align="center">Ensemble Learning</td></tr>
+<tr><td align="center">Gaussian Naive Bayes</td><td align="center">Probabilistic Classification</td></tr>
+<tr><td align="center">Gradient Boosting</td><td align="center">Ensemble Learning</td></tr>
+</table>
+
+<h3 align="center">Model Development Workflow</h3>
+
+<table align="center">
+<tr><th align="center">Stage</th><th align="center">Method</th></tr>
+<tr><td align="center">01</td><td align="center">Stratified train-test split</td></tr>
+<tr><td align="center">02</td><td align="center">Stratified 5-fold cross-validation</td></tr>
+<tr><td align="center">03</td><td align="center">Baseline model comparison</td></tr>
+<tr><td align="center">04</td><td align="center">Hyperparameter tuning on selected models</td></tr>
+<tr><td align="center">05</td><td align="center">Classification evaluation</td></tr>
+<tr><td align="center">06</td><td align="center">Model selection using cross-validation Macro F1</td></tr>
+</table>
+
+<h3 align="center">Evaluation Metrics</h3>
+
+<div align="center">
+
+`Accuracy` · `Precision` · `Recall` · `F1-score`
+
+`Macro F1-score` · `Confusion Matrix` · `Classification Report`
+
+</div>
+
+<p align="center">
+<em>Actual model performance values should be taken from executed notebook outputs. No unverified accuracy or best-model result is claimed here.</em>
+</p>
+
+---
+
+<h2 align="center">📈 Interactive Dashboard Ecosystem</h2>
+
+<h3 align="center">01 — Classification Application</h3>
+
+<div align="center">
+
+[![Launch Classification App](https://img.shields.io/badge/LAUNCH-CLASSIFICATION%20APP-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://datheon-iris-classification.streamlit.app/)
+
+<p>Streamlit-hosted classification application.</p>
+
+</div>
+
+<h3 align="center">02 — Analytics Studio</h3>
+
+<div align="center">
+
+[![Launch Analytics Studio](https://img.shields.io/badge/LAUNCH-ANALYTICS%20STUDIO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://datheon-iris-analytics-studio.streamlit.app/)
+
+<p>Separate Streamlit-hosted analytics experience.</p>
+
+</div>
+
+<h3 align="center">03 — Main HTML Dashboard</h3>
+
+<div align="center">
+
+[![Open Dashboard](https://img.shields.io/badge/OPEN-MAIN%20DASHBOARD-233047?style=for-the-badge)](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/)
+
+</div>
+
+<h3 align="center">04 — Additional Dashboard View</h3>
+
+<div align="center">
+
+[Open Main HTML Dashboard ↗](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/main.html)
+
+</div>
+
+<h3 align="center">05 — Project Presentation</h3>
+
+<div align="center">
+
+[![View Presentation](https://img.shields.io/badge/VIEW-PROJECT%20PRESENTATION-D6B56D?style=for-the-badge)](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/deck.html)
+
+</div>
+
+---
+
+<h2 align="center">🛠️ Technology Stack</h2>
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)](https://matplotlib.org/)
+[![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)](https://seaborn.pydata.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)](https://plotly.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
+
+</div>
+
+<table align="center">
+<tr><th align="center">Technology</th><th align="center">Purpose</th></tr>
+<tr><td align="center">Python</td><td align="center">Core programming</td></tr>
+<tr><td align="center">Pandas</td><td align="center">Data manipulation</td></tr>
+<tr><td align="center">NumPy</td><td align="center">Numerical computation</td></tr>
+<tr><td align="center">Matplotlib</td><td align="center">Data visualization</td></tr>
+<tr><td align="center">Seaborn</td><td align="center">Statistical visualization</td></tr>
+<tr><td align="center">Scikit-learn</td><td align="center">Machine Learning</td></tr>
+<tr><td align="center">Jupyter Notebook</td><td align="center">Data Science experimentation</td></tr>
+<tr><td align="center">Streamlit</td><td align="center">Interactive web applications</td></tr>
+<tr><td align="center">Plotly</td><td align="center">Interactive visualizations</td></tr>
+<tr><td align="center">Joblib</td><td align="center">Model serialization, where used</td></tr>
+<tr><td align="center">Git & GitHub</td><td align="center">Version control</td></tr>
+<tr><td align="center">GitHub Pages</td><td align="center">Static web hosting</td></tr>
+</table>
+
+---
+
+<h2 align="center">📁 Repository Structure</h2>
 
 ```text
 Datheon-ML-Data-Science-Internship/
@@ -259,23 +399,9 @@ Datheon-ML-Data-Science-Internship/
 │   │   └── 04_Classification_Modeling.ipynb
 │   │
 │   ├── Reports/
-│   │   └── Project documentation and presentation files
-│   │
 │   ├── data/
-│   │   ├── raw/
-│   │   └── processed/
-│   │
 │   ├── outputs/
-│   │
 │   ├── src/
-│   │   ├── cleaning.py
-│   │   ├── data_loader.py
-│   │   ├── eda.py
-│   │   ├── inspection.py
-│   │   ├── modeling.py
-│   │   ├── run_pipeline.py
-│   │   └── README.md
-│   │
 │   ├── requirements.txt
 │   └── README.md
 │
@@ -283,95 +409,86 @@ Datheon-ML-Data-Science-Internship/
 └── README.md
 ```
 
-> The tree is a documentation overview. Actual filenames and optional files may differ from the current repository revision.
-
 ---
 
-## ⚙️ Installation & Local Setup
+<h2 align="center">⚙️ Installation & Local Setup</h2>
 
-### Prerequisites
+<h3 align="center">Prerequisites</h3>
 
-- Python 3.10 or a compatible Python version.
-- Git.
-- Jupyter Notebook or JupyterLab.
-- A code editor such as VS Code.
+<div align="center">
 
-### Step 1 — Clone the Repository
+`Python 3.10 or compatible version`
+
+`Git` · `Jupyter Notebook or JupyterLab` · `VS Code or another Python editor`
+
+</div>
+
+<h3 align="center">01 — Clone Repository</h3>
 
 ```bash
 git clone https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship.git
 ```
 
-### Step 2 — Navigate to the Project
+<h3 align="center">02 — Navigate to Project</h3>
 
 ```bash
 cd Datheon-ML-Data-Science-Internship
 ```
 
-### Step 3 — Create a Virtual Environment
+<h3 align="center">03 — Create Virtual Environment</h3>
 
-Windows:
+<p align="center"><strong>Windows</strong></p>
 
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
 ```
 
-macOS / Linux:
+<p align="center"><strong>macOS / Linux</strong></p>
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-### Step 4 — Install Dependencies
+<h3 align="center">04 — Install Dependencies</h3>
 
 ```bash
 pip install -r requirements.txt
 ```
 
-If you are using the project-specific dependency file instead:
-
-```bash
-pip install -r Task-01-Iris-Classification/requirements.txt
-```
-
-Use the dependency file that matches the application or notebook you are running.
-
-### Step 5 — Launch Jupyter Notebook
+<h3 align="center">05 — Launch Jupyter Notebook</h3>
 
 ```bash
 pip install notebook
 jupyter notebook
 ```
 
-Open the `Jupyter-Notebook-Iris-Project` folder and execute the notebooks in sequence.
+<p align="center">Open the project notebook directory and execute the notebooks in sequence.</p>
 
-### Step 6 — Run Streamlit Applications
+<h3 align="center">06 — Run Streamlit Applications</h3>
 
-Run the classification application:
+<p align="center"><strong>Classification App</strong></p>
 
 ```bash
 streamlit run Task-01-Iris-Classification/Dashbord/app.py
 ```
 
-Run the analytics application separately:
+<p align="center"><strong>Analytics Studio</strong></p>
 
 ```bash
 streamlit run Task-01-Iris-Classification/Dashbord/main.py
 ```
 
-Each application must have its required files and dependencies available at the configured paths.
-
 ---
 
-## 🚀 Deployment Architecture
-
-The project uses two hosting approaches.
+<h2 align="center">🚀 Deployment Architecture</h2>
 
 ```mermaid
-flowchart TD
-    A["GitHub Repository"] --> B["Streamlit Community Cloud"]
+flowchart LR
+    A["GitHub Repository"]
+
+    A --> B["Streamlit Community Cloud"]
     A --> C["GitHub Pages"]
 
     B --> D["Classification App"]
@@ -381,96 +498,140 @@ flowchart TD
     C --> G["Additional HTML View"]
     C --> H["Presentation Deck"]
 
-    style A fill:#17243A,color:#fff
-    style B fill:#FF4B4B,color:#fff
-    style C fill:#7356A8,color:#fff
+    style A fill:#233047,color:#ffffff
+    style B fill:#FF4B4B,color:#ffffff
+    style C fill:#7356A8,color:#ffffff
 ```
 
-**Streamlit Community Cloud:** Hosts the Python-based applications.
-
-**GitHub Pages:** Hosts static HTML dashboard and presentation pages.
-
----
-
-## 📖 Learning Outcomes
-
-This project demonstrates practical experience with:
-
-- Python programming for Data Science.
-- Data loading and inspection.
-- Data quality assessment.
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis.
-- Statistical analysis.
-- Data visualization.
-- Supervised Machine Learning.
-- Multi-class classification.
-- Cross-validation.
-- Hyperparameter tuning.
-- Model evaluation and comparison.
-- Interactive dashboard development.
-- GitHub version control.
-- Cloud application deployment.
-
-## 🔮 Future Improvements
-
-Potential future enhancements include:
-
-- Advanced model performance monitoring.
-- More detailed feature importance analysis.
-- Prediction history and export functionality.
-- Improved interactive model comparison.
-- Additional analytical dashboard pages.
-- Reproducible model training and deployment pipeline.
-- Automated data validation.
-- Power BI integration with verified model outputs.
-
-These are proposed enhancements and should not be interpreted as already implemented features.
+<table align="center">
+<tr><th align="center">Platform</th><th align="center">Purpose</th></tr>
+<tr><td align="center">Streamlit Community Cloud</td><td align="center">Python-based applications</td></tr>
+<tr><td align="center">GitHub Pages</td><td align="center">Static HTML dashboard and presentation hosting</td></tr>
+</table>
 
 ---
 
-## 👨‍💻 Author
+<h2 align="center">📖 Learning Outcomes</h2>
 
-\<p align="center">
-&#x20; \<img src="[https://github.com/Shaik-Mohammed-Kaif.png](https://github.com/Shaik-Mohammed-Kaif.png)" width="120" alt="S Mohammed Kaif GitHub Profile"/>
-\</p>
+<table align="center">
+<tr><th align="center">Area</th><th align="center">Skills Demonstrated</th></tr>
+<tr><td align="center">Programming</td><td align="center">Python programming</td></tr>
+<tr><td align="center">Data Preparation</td><td align="center">Data loading, inspection, cleaning and preprocessing</td></tr>
+<tr><td align="center">Analytics</td><td align="center">Exploratory Data Analysis and statistical analysis</td></tr>
+<tr><td align="center">Visualization</td><td align="center">Data visualization</td></tr>
+<tr><td align="center">Machine Learning</td><td align="center">Supervised learning and multi-class classification</td></tr>
+<tr><td align="center">Model Validation</td><td align="center">Cross-validation and hyperparameter tuning</td></tr>
+<tr><td align="center">Evaluation</td><td align="center">Model evaluation</td></tr>
+<tr><td align="center">Development</td><td align="center">Interactive dashboard development</td></tr>
+<tr><td align="center">Deployment</td><td align="center">GitHub version control and cloud deployment</td></tr>
+</table>
 
-\<h3 align="center">S Mohammed Kaif\</h3>
+---
 
-\<p align="center">   \<b>Data Science | Machine Learning | Python | Analytics\</b> \</p>
+<h2 align="center">🔮 Future Enhancements</h2>
 
-\<p align="center">   B.Tech — Computer Science Engineering (Data Science)   \<br/>   St. John's College of Engineering and Technology \</p>
+<div align="center">
 
-\<p align="center">   \<a href="[https://github.com/Shaik-Mohammed-Kaif](https://github.com/Shaik-Mohammed-Kaif)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
+Advanced Model Performance Monitoring
+
+Feature Importance Analysis
+
+Prediction History and Export Functionality
+
+Enhanced Model Comparison
+
+Automated Data Validation
+
+Reproducible Model Training Pipeline
+
+Power BI Integration with Verified Model Outputs
+
+</div>
+
+<p align="center"><em>These are proposed future improvements, not claims of completed functionality.</em></p>
+
+---
+
+<h2 align="center">👨‍💻 About the Author</h2>
+
+<div align="center">
+
+<img src="https://github.com/Shaik-Mohammed-Kaif.png" width="130" alt="S Mohammed Kaif GitHub Profile"/>
+
+<h3>S Mohammed Kaif</h3>
+
+**Data Science | Data Analytics | Machine Learning | AI**
+
+B.Tech — Computer Science Engineering (Data Science)
+
+St. John's College of Engineering and Technology
+
+Andhra Pradesh, India
+
+<br>
+
+<h3>Areas of Interest</h3>
+
+`Data Science` · `Data Analytics` · `Python` · `SQL`
+
+`Statistics` · `Machine Learning` · `Deep Learning` · `Data Visualization`
+
+<br>
+
+<h3>Technical Skills</h3>
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)](https://www.tableau.com/)
+
+<br>
+
+<a href="https://github.com/Shaik-Mohammed-Kaif">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
+</a>
+
+<br><br>
 
 **Project:** Datheon — Machine Learning & Data Science Internship
 
-**Repository:** [Datheon-ML-Data-Science-Internship](https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship)
+</div>
 
 ---
 
-## 📜 Internship Context
+<h2 align="center">📜 Internship Context</h2>
 
-This project is associated with the Datheon Machine Learning & Data Science Internship program.
-
-**Program:** Machine Learning & Data Science Internship
-
-**Organization:** Datheon
-
-**Engagement:** Remote / Virtual Project-Based Program
-
-**Project:** Iris Classification
+<table align="center">
+<tr><th align="center">Detail</th><th align="center">Information</th></tr>
+<tr><td align="center">Organization</td><td align="center">Datheon</td></tr>
+<tr><td align="center">Program</td><td align="center">Machine Learning & Data Science Internship</td></tr>
+<tr><td align="center">Engagement</td><td align="center">Remote / Virtual Project-Based Program</td></tr>
+<tr><td align="center">Project</td><td align="center">Iris Classification</td></tr>
+</table>
 
 ---
 
-## ⭐ Support & Acknowledgement
+<div align="center">
 
-If you find this project useful for learning Data Science, Python, Exploratory Data Analysis or Machine Learning, consider giving the repository a ⭐ on GitHub.
+<h2>⭐ Support This Project</h2>
 
-Your feedback and suggestions are welcome.
+<p>If you find this project useful, consider giving the repository a star.</p>
 
-\<p align="center">   \<b>DATHEON\</b>   \<br/>   \<i>Turning Data Into Intelligence.\</i>   \<br/>\<br/>   \<img src="[https://img.shields.io/badge/Built%20with-Python%20%26%20Machine%20Learning-17243A?style=flat-square](https://img.shields.io/badge/Built%20with-Python%20%26%20Machine%20Learning-17243A?style=flat-square)"/> \</p>
+**DATHEON — Turning Data Into Intelligence.**
 
-\<p align="center">
-&#x20; © S Mohammed Kaif | Datheon Iris Classification Project
-\</p>
+<a href="https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship">
+<img src="https://img.shields.io/badge/⭐-Star%20on%20GitHub-D6B56D?style=for-the-badge" alt="Star Repository"/>
+</a>
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=DM+Sans&weight=600&size=17&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=650&lines=Thanks+for+visiting+DATHEON.;Keep+Learning.+Keep+Building.+Keep+Growing." alt="Animated footer message"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F14,50:374151,100:111827&height=110&section=footer" width="100%" alt="Animated footer"/>
+
+<sub>© S Mohammed Kaif | Datheon Iris Classification Project</sub>
+
+</div>
