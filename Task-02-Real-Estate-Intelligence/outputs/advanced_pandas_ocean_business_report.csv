@@ -1,0 +1,6 @@
+ocean_proximity,block_groups,median_house_value,average_house_value,median_income,average_population,share_of_dataset_percent
+ISLAND,5,414700.0,380440.0,2.74,668.0,0.02
+NEAR BAY,2290,233800.0,259212.31,3.82,1230.32,11.09
+NEAR OCEAN,2658,229450.0,249433.98,3.65,1354.01,12.88
+<1H OCEAN,9136,214850.0,240084.28,3.88,1520.29,44.26
+INLAND,6551,108500.0,124805.39,2.99,1391.05,31.74

@@ -1,0 +1,15 @@
+{
+  "project": "DATHEON Task 02 - Real Estate Price Intelligence",
+  "target": "median_house_value",
+  "selected_model": "Linear Regression (OLS)",
+  "selection_basis": "Lowest RMSE among compared models on the held-out test split",
+  "metrics": {
+    "MAE_USD": 49023.49959017966,
+    "RMSE_USD": 68041.45591741231,
+    "R2": 0.6535973060739083
+  },
+  "train_rows": 16512,
+  "test_rows": 4128,
+  "random_state": 42,
+  "model_file": "D:\\Datheon-ML-Data-Science-Internship\\Task-02-Real-Estate-Intelligence\\models\\datheon_final_housing_price_pipeline.joblib"
+}

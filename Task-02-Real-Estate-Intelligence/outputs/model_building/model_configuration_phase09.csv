@@ -1,0 +1,4 @@
+model,algorithm,regularization,alpha,fit_intercept
+OLS,LinearRegression,None,,True
+Ridge,Ridge,L2,1.0,True
+Lasso,Lasso,L1,0.001,True

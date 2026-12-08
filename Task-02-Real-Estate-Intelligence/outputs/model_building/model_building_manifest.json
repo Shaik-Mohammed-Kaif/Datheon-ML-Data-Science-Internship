@@ -1,0 +1,25 @@
+{
+    "phase": "09 - Model Building",
+    "target": "median_house_value",
+    "training_rows": 16512,
+    "transformed_feature_count": 34,
+    "models": {
+        "OLS": {
+            "estimator": "LinearRegression",
+            "regularization": "none"
+        },
+        "Ridge": {
+            "estimator": "Ridge",
+            "regularization": "L2",
+            "alpha": 1.0
+        },
+        "Lasso": {
+            "estimator": "Lasso",
+            "regularization": "L1",
+            "alpha": 0.001,
+            "max_iter": 30000,
+            "n_iter": 30000
+        }
+    },
+    "test_set_used_for_training": false
+}

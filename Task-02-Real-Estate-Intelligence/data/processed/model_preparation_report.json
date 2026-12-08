@@ -1,0 +1,23 @@
+{
+    "input_rows":20640,
+    "input_predictor_columns":26,
+    "numeric_input_columns":24,
+    "categorical_input_columns":2,
+    "train_rows":16512,
+    "test_rows":4128,
+    "prepared_feature_count":34,
+    "train_matrix_shape":[
+        16512,
+        34
+    ],
+    "test_matrix_shape":[
+        4128,
+        34
+    ],
+    "train_test_index_overlap":0,
+    "train_missing_values":0,
+    "test_missing_values":0,
+    "test_size":0.2,
+    "random_state":42,
+    "stratification_used":true
+}

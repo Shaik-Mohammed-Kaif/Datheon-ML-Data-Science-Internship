@@ -1,0 +1,20 @@
+feature,formula_or_method,business_interpretation
+rooms_per_household,total_rooms / households,Rooms per household in a block group
+bedrooms_per_household,total_bedrooms / households,Bedrooms per household in a block group
+bedrooms_per_room,total_bedrooms / total_rooms,Bedroom share of total rooms
+households_per_room,households / total_rooms,Households relative to room count
+population_per_household,population / households,People per household
+rooms_per_person,total_rooms / population,Rooms relative to population
+bedrooms_per_person,total_bedrooms / population,Bedrooms relative to population
+income_x_rooms,median_income * rooms_per_household,Income and room-space interaction
+income_x_age,median_income * housing_median_age,Income and housing-age interaction
+latitude_squared,latitude ** 2,Squared latitude term
+longitude_squared,longitude ** 2,Squared longitude term
+latitude_longitude_interaction,latitude * longitude,Latitude-longitude interaction
+log_total_rooms,log1p(total_rooms),Log-transformed room count
+log_total_bedrooms,log1p(total_bedrooms),Log-transformed bedroom count
+log_population,log1p(population),Log-transformed population count
+log_households,log1p(households),Log-transformed household count
+income_segment,"pd.cut(median_income, fixed bins)",Business-defined income group
+ocean_*,One-hot encoding of ocean_proximity,Binary ocean-proximity category indicators
+income_segment_*,One-hot encoding of income_segment,Binary income-segment indicators

@@ -1,0 +1,4 @@
+analysis,test_statistic,p_value,effect_size,effect_measure
+Welch t-test: NEAR OCEAN vs INLAND,49.29562759399414,0.0,1.409724473953247,Cohen's d
+ANOVA: ocean proximity groups,1612.1407470703125,0.0,0.23809874057769775,Eta-squared
+Chi-square: ocean proximity × income quartile,1295.7905137525065,4.021306590806296e-270,0.1446611536740528,Cramér's V

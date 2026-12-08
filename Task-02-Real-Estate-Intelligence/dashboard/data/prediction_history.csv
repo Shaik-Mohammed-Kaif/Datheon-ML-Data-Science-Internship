@@ -1,0 +1,7 @@
+prediction_id,created_at_utc,batch_id,source_row,input_mode,longitude,latitude,housing_median_age,total_rooms,total_bedrooms,population,households,median_income,ocean_proximity,predicted_median_house_value,model_version,selected_model
+6a060fb2-14ae-4a2e-be17-9a5aed52c0b6,2026-12-06T11:51:01.339092+00:00,,,single,-122.23,37.88,30.0,2500.0,500.0,1200.0,500.0,4.0,<1H OCEAN,234353.06284045472,1.0.0,Hist Gradient Boosting
+a84bf257-9102-42b9-9145-ae9476a6e388,2026-12-06T11:54:04.195576+00:00,,,single,-122.23,37.88,30.0,2500.0,500.0,1200.0,500.0,4.0,<1H OCEAN,234353.06284045472,1.0.0,Hist Gradient Boosting
+19c1197d-35d4-445a-adc4-1794792efdb1,2026-12-06T11:56:40.848137+00:00,,,single,-122.23,37.88,30.0,2500.0,500.0,1200.0,500.0,4.0,<1H OCEAN,245380.79867891734,1.1.0,Ridge Regression
+a771fbf1-165c-4118-bf0c-fbb5f22bffe5,2026-12-06T13:46:21.975926+00:00,,,single,-122.23,37.88,30.0,2500.0,500.0,1200.0,500.0,4.0,<1H OCEAN,245318.20762968366,1.1.0,Ridge Regression
+c5abe91d-ec8a-4df9-9170-30c928bbfaa0,2026-12-06T13:47:46.416259+00:00,,,single,-122.23,37.88,30.0,2500.0,500.0,1200.0,500.0,4.0,<1H OCEAN,245318.20762968366,1.1.0,Ridge Regression
+7da136af-6b54-4e5e-82af-fd4b37be2302,2026-12-06T13:48:07.009494+00:00,,,single,-122.23,37.88,30.0,2500.0,500.0,1200.0,500.0,4.0,<1H OCEAN,215329.32710280374,2.0.0,Decision Tree

@@ -1,0 +1,4 @@
+category,n,sample_median,bootstrap_ci_lower,bootstrap_ci_upper
+INLAND,6551,108500.0,106747.5,110400.0
+NEAR OCEAN,2658,229450.0,224400.0,234776.25
+NEAR BAY,2290,233800.0,226516.25,240926.25

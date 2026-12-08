@@ -1,0 +1,46 @@
+feature,coefficient,abs_coefficient,model
+numeric__latitude_longitude_interaction,5061469.8684553765,5061469.8684553765,OLS
+numeric__longitude_squared,3249599.5801916234,3249599.5801916234,OLS
+numeric__latitude,2803620.5049929456,2803620.5049929456,OLS
+numeric__longitude,2049696.1617109647,2049696.1617109647,OLS
+numeric__latitude_squared,1122656.8376966415,1122656.8376966415,OLS
+categorical__ocean_proximity_ISLAND,108536.6237630429,108536.6237630429,OLS
+numeric__median_income,54580.44927668811,54580.44927668811,OLS
+categorical__ocean_proximity_INLAND,-47730.969135301835,47730.969135301835,OLS
+numeric__bedrooms_per_household,-44840.563878399116,44840.563878399116,OLS
+categorical__income_segment_Very High,41007.91207115741,41007.91207115741,OLS
+categorical__income_segment_High,32766.02147452476,32766.02147452476,OLS
+categorical__income_segment_Very Low,-32313.587792432336,32313.587792432336,OLS
+numeric__log_population,-32105.38231156887,32105.38231156887,OLS
+numeric__log_total_bedrooms,30987.129414977193,30987.129414977193,OLS
+categorical__income_segment_Low,-29283.508970610157,29283.508970610157,OLS
+categorical__ocean_proximity_ISLAND,136964.88989327455,136964.88989327455,Ridge
+numeric__latitude,97356.33633776296,97356.33633776296,Ridge
+numeric__longitude,-95237.53440633614,95237.53440633614,Ridge
+numeric__latitude_longitude_interaction,86480.19252444303,86480.19252444303,Ridge
+numeric__latitude_squared,-84452.44074731659,84452.44074731659,Ridge
+categorical__ocean_proximity_INLAND,-60906.49233821149,60906.49233821149,Ridge
+numeric__median_income,54093.014092314355,54093.014092314355,Ridge
+numeric__bedrooms_per_household,-45055.33495081033,45055.33495081033,Ridge
+categorical__income_segment_Very High,42325.044481497134,42325.044481497134,Ridge
+numeric__log_total_bedrooms,36141.74728006699,36141.74728006699,Ridge
+categorical__income_segment_Very Low,-33232.00948144488,33232.00948144488,Ridge
+categorical__income_segment_High,32955.626494614444,32955.626494614444,Ridge
+categorical__ocean_proximity_NEAR BAY,-31464.291626263665,31464.291626263665,Ridge
+numeric__log_population,-30503.311683462114,30503.311683462114,Ridge
+categorical__income_segment_Low,-29743.617454764095,29743.617454764095,Ridge
+numeric__longitude,-558745.1075409076,558745.1075409076,Lasso
+numeric__longitude_squared,-471015.5445412947,471015.5445412947,Lasso
+numeric__latitude_longitude_interaction,166587.8780252418,166587.8780252418,Lasso
+categorical__ocean_proximity_ISLAND,156496.85275795782,156496.85275795782,Lasso
+numeric__latitude,146712.16364744463,146712.16364744463,Lasso
+numeric__latitude_squared,-68231.64444695726,68231.64444695726,Lasso
+categorical__income_segment_Very High,57484.73259393412,57484.73259393412,Lasso
+numeric__median_income,54517.20856965399,54517.20856965399,Lasso
+categorical__income_segment_High,48550.59082210553,48550.59082210553,Lasso
+numeric__bedrooms_per_household,-44050.80715981809,44050.80715981809,Lasso
+numeric__log_total_bedrooms,39372.434257775814,39372.434257775814,Lasso
+numeric__log_population,-32632.948950820413,32632.948950820413,Lasso
+categorical__ocean_proximity_INLAND,-23547.726103970017,23547.726103970017,Lasso
+numeric__rooms_per_household,21720.770911694715,21720.770911694715,Lasso
+numeric__households,20564.65097598065,20564.65097598065,Lasso

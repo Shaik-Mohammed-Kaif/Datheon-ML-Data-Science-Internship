@@ -1,0 +1,52 @@
+{
+    "project": "DATHEON Task 02 - Real Estate Price Intelligence",
+    "phase": "Exploratory Data Analysis",
+    "generated_at_utc": "2026-12-01T08:20:43.323688+00:00",
+    "input_file": "D:\\Datheon-ML-Data-Science-Internship\\Task-02-Real-Estate-Intelligence\\data\\processed\\housing_cleaned.csv",
+    "dataset_shape": [
+        20640,
+        10
+    ],
+    "target": "median_house_value",
+    "target_summary": {
+        "count": 20640.0,
+        "mean": 206855.81690891474,
+        "std": 115395.61587441387,
+        "min": 14999.0,
+        "25%": 119600.0,
+        "50%": 179700.0,
+        "75%": 264725.0,
+        "max": 500001.0
+    },
+    "target_correlations": {
+        "median_income": 0.6880752079585577,
+        "latitude": -0.1441602768746574,
+        "total_rooms": 0.1341531138065627,
+        "housing_median_age": 0.10562341249321065,
+        "households": 0.0658426505700564,
+        "total_bedrooms": 0.049456861920854286,
+        "longitude": -0.0459666151179817,
+        "population": -0.024649678888894865
+    },
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "ocean_proximity_counts": {
+        "<1H OCEAN": 9136,
+        "INLAND": 6551,
+        "NEAR OCEAN": 2658,
+        "NEAR BAY": 2290,
+        "ISLAND": 5
+    },
+    "skewness": {
+        "population": 4.935858226727124,
+        "total_rooms": 4.147343450632158,
+        "total_bedrooms": 3.48114086310131,
+        "households": 3.4104377116671474,
+        "median_income": 1.6466567021344465,
+        "median_house_value": 0.9777632739098342,
+        "latitude": 0.4659530037099799,
+        "longitude": -0.2978012079524363,
+        "housing_median_age": 0.06033063759913685
+    },
+    "scope_note": "EDA only; no cleaning, feature engineering, or model fitting performed."
+}

@@ -1,0 +1,98 @@
+{
+  "model_version": "2.0.0",
+  "created_at_utc": "2026-12-06T12:17:15.114966+00:00",
+  "selected_model": "Decision Tree",
+  "feature_columns": [
+    "longitude",
+    "latitude",
+    "housing_median_age",
+    "total_rooms",
+    "total_bedrooms",
+    "population",
+    "households",
+    "median_income",
+    "ocean_proximity"
+  ],
+  "target_column": "median_house_value",
+  "target_description": "California census block-group median house value in USD",
+  "source_rows_used": 20640,
+  "train_rows": 16512,
+  "test_rows": 4128,
+  "random_state": 42,
+  "cv_strategy": "2-fold stratified CV on training partition; fixed 80/20 holdout",
+  "selection_metric": "user-selected model",
+  "cv_winner_model": "Hist Gradient Boosting",
+  "selection_preference": "Ridge Regression",
+  "comparison": [
+    {
+      "Model": "Hist Gradient Boosting",
+      "CV MAE (USD)": 33807.632999543726,
+      "CV RMSE (USD)": 50320.00884679504,
+      "CV R\u00b2": 0.8096572474575602,
+      "CV RMSE SD": 15.474348286657914
+    },
+    {
+      "Model": "Random Forest",
+      "CV MAE (USD)": 34382.62129031708,
+      "CV RMSE (USD)": 52016.14515342879,
+      "CV R\u00b2": 0.7966092039850745,
+      "CV RMSE SD": 17.25956228979703
+    },
+    {
+      "Model": "Extra Trees",
+      "CV MAE (USD)": 37208.03836168306,
+      "CV RMSE (USD)": 55197.517837490406,
+      "CV R\u00b2": 0.7709619816333013,
+      "CV RMSE SD": 412.8182567892909
+    },
+    {
+      "Model": "Decision Tree",
+      "CV MAE (USD)": 43042.09895589207,
+      "CV RMSE (USD)": 62893.91897581279,
+      "CV R\u00b2": 0.70264169460332,
+      "CV RMSE SD": 192.83842409745193
+    },
+    {
+      "Model": "Linear Regression",
+      "CV MAE (USD)": 49786.1828901798,
+      "CV RMSE (USD)": 68814.69786532049,
+      "CV R\u00b2": 0.6440210222514189,
+      "CV RMSE SD": 414.34611293588387
+    },
+    {
+      "Model": "Ridge Regression",
+      "CV MAE (USD)": 49803.800907933386,
+      "CV RMSE (USD)": 68849.7886290691,
+      "CV R\u00b2": 0.6436589459555438,
+      "CV RMSE SD": 390.4086053756182
+    },
+    {
+      "Model": "Dummy baseline",
+      "CV MAE (USD)": 88325.54941860466,
+      "CV RMSE (USD)": 118509.67023065058,
+      "CV R\u00b2": -0.05576869519022842,
+      "CV RMSE SD": 690.4558105196265
+    },
+    {
+      "Model": "Support Vector Machine (LinearSVR)",
+      "CV MAE (USD)": 198093.89505813853,
+      "CV RMSE (USD)": 229240.48529585518,
+      "CV R\u00b2": -2.9503814373913757,
+      "CV RMSE SD": 966.7108949679241
+    }
+  ],
+  "random_holdout_metrics": {
+    "MAE": 50197.83075881264,
+    "RMSE": 68840.71833920486,
+    "R2": 0.6453188859506199
+  },
+  "geographic_holdout_metrics": {
+    "MAE": 54458.496700506985,
+    "RMSE": 77354.09203251466,
+    "R2": 0.5892074736180543
+  },
+  "target_cap_value": 500001,
+  "target_cap_records": 965,
+  "target_cap_share": 0.04675387596899225,
+  "deployed_for_prediction_at_utc": "2026-12-06T13:48:07.000830+00:00"
+}

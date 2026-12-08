@@ -1,0 +1,8 @@
+{
+  "phase": "09",
+  "dataset": "D:\\Datheon-ML-Data-Science-Internship\\Task-02-Real-Estate-Intelligence\\data\\processed\\housing_feature_engineered.csv",
+  "rows_analysed": 20640,
+  "business_questions": 40,
+  "visualization_library": "Plotly",
+  "scope": "Business analytics and visualization only"
+}

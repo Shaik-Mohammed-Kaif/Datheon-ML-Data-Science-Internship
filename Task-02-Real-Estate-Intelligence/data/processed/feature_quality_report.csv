@@ -1,0 +1,37 @@
+,missing_values,infinite_values
+longitude,0,0.0
+latitude,0,0.0
+housing_median_age,0,0.0
+total_rooms,0,0.0
+total_bedrooms,0,0.0
+population,0,0.0
+households,0,0.0
+median_income,0,0.0
+ocean_proximity,0,0.0
+rooms_per_household,0,0.0
+bedrooms_per_household,0,0.0
+bedrooms_per_room,0,0.0
+households_per_room,0,0.0
+population_per_household,0,0.0
+rooms_per_person,0,0.0
+bedrooms_per_person,0,0.0
+income_x_rooms,0,0.0
+income_x_age,0,0.0
+latitude_squared,0,0.0
+longitude_squared,0,0.0
+latitude_longitude_interaction,0,0.0
+log_total_rooms,0,0.0
+log_total_bedrooms,0,0.0
+log_population,0,0.0
+log_households,0,0.0
+income_segment,0,0.0
+ocean_<1H OCEAN,0,0.0
+ocean_INLAND,0,0.0
+ocean_ISLAND,0,0.0
+ocean_NEAR BAY,0,0.0
+ocean_NEAR OCEAN,0,0.0
+income_segment_Very Low,0,0.0
+income_segment_Low,0,0.0
+income_segment_Medium,0,0.0
+income_segment_High,0,0.0
+income_segment_Very High,0,0.0

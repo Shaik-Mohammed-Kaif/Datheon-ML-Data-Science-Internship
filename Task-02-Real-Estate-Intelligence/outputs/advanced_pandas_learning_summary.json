@@ -1,0 +1,36 @@
+{
+    "project": "DATHEON Task 02 - Real Estate Price Intelligence",
+    "module": "Advanced Pandas for Business Analytics",
+    "generated_at_utc": "2026-12-01T08:29:48.501815+00:00",
+    "input_file": "D:\\Datheon-ML-Data-Science-Internship\\Task-02-Real-Estate-Intelligence\\data\\processed\\housing_cleaned.csv",
+    "dataset_rows": 20640,
+    "dataset_columns": 19,
+    "techniques_covered": [
+        "selection and filtering",
+        "memory_usage",
+        "groupby",
+        "named aggregation",
+        "agg",
+        "transform",
+        "filter",
+        "pivot_table",
+        "crosstab",
+        "stack/unstack",
+        "merge",
+        "concat",
+        "query",
+        "assign",
+        "pipe",
+        "rank",
+        "cut",
+        "qcut",
+        "value_counts",
+        "vectorized operations"
+    ],
+    "business_outputs": [
+        "advanced_pandas_ocean_business_report.csv",
+        "advanced_pandas_ocean_age_crosstab.csv",
+        "advanced_pandas_value_pivot.csv"
+    ],
+    "scope_note": "Business-focused Pandas practice; no model fitting or time-series analysis."
+}

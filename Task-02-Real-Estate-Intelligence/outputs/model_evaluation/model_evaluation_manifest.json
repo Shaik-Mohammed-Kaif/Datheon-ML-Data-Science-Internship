@@ -1,0 +1,23 @@
+{
+    "phase": "10 - Model Evaluation",
+    "test_rows": 4128,
+    "models_evaluated": [
+        "OLS",
+        "Ridge",
+        "Lasso"
+    ],
+    "metrics": [
+        "MAE",
+        "MSE",
+        "RMSE",
+        "R2"
+    ],
+    "test_set_used_for_training": false,
+    "evaluation_artifacts": [
+        "model_evaluation_metrics_phase10.csv",
+        "test_predictions_and_residuals_phase10.csv",
+        "residual_summary_phase10.csv",
+        "segment_level_errors_phase10.csv",
+        "ranked_model_metrics_phase10.csv"
+    ]
+}

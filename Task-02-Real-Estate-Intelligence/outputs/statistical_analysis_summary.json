@@ -1,0 +1,54 @@
+{
+    "project": "DATHEON Task 02 - Real Estate Price Intelligence",
+    "phase": "Statistical Analysis",
+    "generated_at_utc": "2026-12-01T08:36:43.363413+00:00",
+    "input_file": "D:\\Datheon-ML-Data-Science-Internship\\Task-02-Real-Estate-Intelligence\\data\\processed\\housing_cleaned.csv",
+    "rows": 20640,
+    "target": "median_house_value",
+    "target_descriptive": {
+        "count": 20640.0,
+        "mean": 206855.8125,
+        "std": 115395.6171875,
+        "min": 14999.0,
+        "25%": 119600.0,
+        "50%": 179700.0,
+        "75%": 264725.0,
+        "max": 500001.0
+    },
+    "target_mean_ci95": [
+        205281.43795737647,
+        208430.18704262353
+    ],
+    "target_median_bootstrap_ci95": [
+        178050.0,
+        181600.0
+    ],
+    "pearson_income_target": {
+        "r": 0.6880753040313721,
+        "p": 0.0
+    },
+    "spearman_income_target": {
+        "rho": 0.6767781095942506,
+        "p": 0.0
+    },
+    "welch_coastal_vs_inland": {
+        "t": 49.29562759399414,
+        "p": 0.0,
+        "cohens_d": 1.409724473953247
+    },
+    "anova_ocean_groups": {
+        "f": 1612.1407470703125,
+        "p": 0.0,
+        "eta_squared": 0.23809874057769775
+    },
+    "kruskal_ocean_groups": {
+        "h": 6634.56884765625,
+        "p": 0.0
+    },
+    "chi_square_income_band_ocean": {
+        "chi2": 1295.7905137525065,
+        "p": 4.021306590806296e-270,
+        "cramers_v": 0.1446611536740528
+    },
+    "interpretation_warning": "Associational block-group analysis; not causal or property-level valuation."
+}
