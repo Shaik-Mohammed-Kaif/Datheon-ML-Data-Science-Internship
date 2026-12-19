@@ -1,0 +1,5 @@
+outcome,count,meaning
+True Negative,859,Non-churn correctly predicted
+False Positive,176,Non-churn incorrectly flagged as churn
+False Negative,130,Churn customer missed by model
+True Positive,244,Churn customer correctly identified

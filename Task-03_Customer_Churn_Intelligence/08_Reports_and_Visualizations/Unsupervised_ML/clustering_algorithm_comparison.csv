@@ -1,0 +1,4 @@
+Algorithm,Rows evaluated,Clusters,Noise percentage,Silhouette
+K-Means,7043,2,0.0,0.2463854456298929
+Hierarchical,2000,2,0.0,0.25247329335078844
+DBSCAN,2000,6,68.30000000000001,0.3630038393093891

@@ -1,0 +1,4 @@
+Feature,ZScore_Abs_Greater_Than_3,Status
+tenure,0,Calculated
+MonthlyCharges,0,Calculated
+TotalCharges,0,Calculated

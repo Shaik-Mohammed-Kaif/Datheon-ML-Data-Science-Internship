@@ -1,0 +1,6 @@
+strategy,changes_row_count,potential_advantage,potential_risk
+Original data,No,Preserves observed training distribution,May favor majority class
+Class weighting,No,Raises penalty for minority-class errors,Estimator support varies
+Random oversampling,Yes,Increases minority representation,Can overfit duplicated records
+Random undersampling,Yes,Reduces majority dominance and data volume,Can discard useful information
+SMOTE,Yes,Creates interpolated minority examples,Synthetic records may be unrealistic

@@ -1,0 +1,5 @@
+Test,Test_Statistic,P_Value,Alpha,Decision
+One-sample t-test: tenure vs 30 months,1.7476053311806163,0.081147485007577,0.05,Fail to reject H0
+Welch t-test: tenure by churn,-34.823818696312976,1.195494547260576e-232,0.05,Reject H0
+Chi-square: contract vs churn,1184.5965720837926,5.863038300673391e-258,0.05,Reject H0
+One-way ANOVA: monthly charges by contract,20.828045474730267,9.575270975922414e-10,0.05,Reject H0

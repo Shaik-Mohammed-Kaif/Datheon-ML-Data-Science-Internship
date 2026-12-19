@@ -1,0 +1,2 @@
+partition,candidate,threshold,accuracy,precision_churn,recall_churn,f1_churn,roc_auc,pr_auc_average_precision
+Untouched final test,gini_ccp_alpha_0.0005878800869,0.25,0.7636621717530163,0.5409181636726547,0.7245989304812834,0.6194285714285714,0.8238652509752256,0.5921474226846547

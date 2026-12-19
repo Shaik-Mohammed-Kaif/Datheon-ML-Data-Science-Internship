@@ -1,0 +1,4 @@
+partition,rows,churn_rate_pct
+Full dataset,7043,26.54
+Training set,5634,26.54
+Test set,1409,26.54

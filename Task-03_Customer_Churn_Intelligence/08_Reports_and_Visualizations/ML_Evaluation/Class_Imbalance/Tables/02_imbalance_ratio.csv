@@ -1,0 +1,2 @@
+training_rows,majority_class,majority_count,minority_class,minority_count,imbalance_ratio,ratio_label
+5634,0,4139,1,1495,2.7686,2.77:1

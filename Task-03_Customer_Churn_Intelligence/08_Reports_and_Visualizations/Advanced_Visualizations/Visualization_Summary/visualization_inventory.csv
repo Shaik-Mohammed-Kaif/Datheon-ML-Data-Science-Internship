@@ -1,0 +1,13 @@
+chart_type,library,purpose,format
+Histogram,Matplotlib,Tenure distribution,Static
+KDE,Seaborn,Monthly charge density,Static
+Box plot,Seaborn,Total charge spread,Static
+Violin plot,Seaborn,Monthly charges by churn,Static
+Pair plot,Seaborn,Selected numerical relationships,Static
+Correlation heatmap,Seaborn,Numerical correlations,Static
+Treemap,Plotly,Contract and churn composition,Interactive
+Sunburst,Plotly,Service-contract hierarchy,Interactive
+Radar,Plotly Graph Objects,Normalized contract profile,Interactive
+Dropdown chart,Plotly Graph Objects,Category selection,Interactive
+Range slider,Plotly Graph Objects,Tenure and charges,Interactive
+Faceted histogram,Plotly,Tenure by contract and churn,Interactive

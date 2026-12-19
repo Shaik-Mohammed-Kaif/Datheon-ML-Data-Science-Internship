@@ -1,0 +1,9 @@
+validation,passed
+train_rows_preserved,True
+test_rows_preserved,True
+same_train_test_features,True
+all_train_values_finite,True
+all_test_values_finite,True
+no_identifier_in_features,True
+target_not_in_predictors,True
+train_test_indices_disjoint,True

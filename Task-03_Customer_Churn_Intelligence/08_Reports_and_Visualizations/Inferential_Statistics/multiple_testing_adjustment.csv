@@ -1,0 +1,4 @@
+Test,Raw_P_Value,Adjusted_P_Value,Reject_After_FDR
+Welch t-test: tenure by churn,1.195494547260576e-232,1.793241820890864e-232,True
+Chi-square: contract vs churn,5.863038300673391e-258,1.7589114902020177e-257,True
+ANOVA: monthly charges by contract,9.575270975922414e-10,9.575270975922414e-10,True

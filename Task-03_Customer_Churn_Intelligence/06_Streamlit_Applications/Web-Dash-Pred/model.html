@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DATHEON | Model Analysis</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"
+ onerror="this.onerror=null;this.src='https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.7/chart.umd.min.js'"></script>
+<style>
+:root{font-family:Inter,"Segoe UI",Arial,sans-serif;color-scheme:dark;--bg:#07111f;--surface:#101e30;--surface2:#0b1a2b;--line:#29435a;--text:#edf5fc;--muted:#a2b4c5;--accent:#21c7d8;--accent2:#a879ed;--green:#35b99a;--gold:#e7c65b;--grid:rgba(150,180,205,.10);--chartText:#dce9f5;--tooltip:#13263a}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;min-height:0;overflow:hidden;background:var(--bg);color:var(--text);font-family:Inter,"Segoe UI",Arial,sans-serif}
+body{background:radial-gradient(ellipse at 5% 0%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 33%),radial-gradient(ellipse at 98% 100%,color-mix(in srgb,var(--accent2) 8%,transparent),transparent 32%),var(--bg)}
+#modelApp{width:100%;height:100vh;height:100dvh;max-width:1920px;margin:auto;padding:10px 20px 7px;display:grid;grid-template-rows:66px 76px minmax(0,1fr) 14px;gap:8px;overflow:hidden}
+header{display:flex;align-items:center;border-bottom:1px solid var(--line);padding:0 8px 8px;gap:17px;min-width:0}
+.brand{display:flex;align-items:center;gap:12px;min-width:265px}.logo{width:52px;height:52px;display:grid;place-items:center;flex:none}.logo svg{width:100%;height:100%;filter:drop-shadow(0 0 9px #16e6d2aa)}.brandname{font-size:24px;font-weight:900;letter-spacing:3.8px;line-height:1.05}.tag{font-size:9px;color:var(--muted);letter-spacing:2.3px;margin-top:5px}.vline{height:43px;width:1px;background:var(--line);flex:none}.headtitle{min-width:230px}.headtitle b{font-size:22px;letter-spacing:-.4px;font-weight:800}.headtitle small{display:block;color:var(--muted);font-size:11px;margin-top:5px}.headright{margin-left:auto;display:flex;gap:7px;align-items:center;min-width:0}.nav{border:1px solid var(--line);border-radius:20px;padding:9px 12px;font-size:10px;color:var(--muted);background:var(--surface);white-space:nowrap;cursor:pointer}.nav.active{border-color:var(--accent);color:var(--text);box-shadow:0 0 12px color-mix(in srgb,var(--accent) 25%,transparent)}.theme-cycle{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:20px;padding:8px 11px;background:var(--surface);color:var(--text);font-size:10px;font-weight:750;white-space:nowrap;cursor:pointer}.theme-cycle b{font-size:13px;color:var(--accent)}
+/* Page heading and summary strip */
+.page-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}.heading-left{display:flex;align-items:center;gap:13px;min-width:390px}.hex-logo{width:48px;height:48px;flex:none;filter:drop-shadow(0 0 7px color-mix(in srgb,var(--accent2) 60%,transparent))}.heading-left h1{font-size:clamp(23px,2vw,33px);margin:0;white-space:nowrap}.heading-divider{height:43px;width:1px;background:var(--line)}.heading-left p{font-size:10px;line-height:1.4;color:var(--muted);max-width:330px;margin:0}.summary-kpis{display:grid;grid-template-columns:repeat(4,minmax(105px,1fr));gap:8px;flex:1;max-width:760px}.summary-kpi{height:60px;min-width:0;display:flex;align-items:center;gap:9px;padding:7px 10px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(135deg,var(--surface2),var(--surface));box-shadow:0 0 13px color-mix(in srgb,var(--accent) 8%,transparent)}.summary-kpi.best{border-color:var(--accent2);background:linear-gradient(120deg,color-mix(in srgb,var(--accent2) 16%,var(--surface)),var(--surface))}.summary-kpi .ico{font-size:23px;color:var(--accent);width:25px;text-align:center;flex:none}.summary-kpi.best .ico{color:var(--accent2)}.summary-kpi b{display:block;font-size:19px;line-height:1.05}.summary-kpi small{display:block;color:var(--muted);font-size:9px;margin-top:3px;white-space:nowrap}
+/* Six-card Power BI canvas */
+.panels{display:grid;grid-template-columns:1.18fr 1fr 1.02fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:9px;min-height:0}
+.panel{min-width:0;min-height:0;border:1px solid var(--line);border-radius:13px;padding:9px 11px;background:linear-gradient(145deg,color-mix(in srgb,var(--surface2) 96%,transparent),var(--surface));box-shadow:0 0 16px color-mix(in srgb,var(--accent) 7%,transparent),inset 0 1px 0 rgba(255,255,255,.035);overflow:hidden;display:flex;flex-direction:column}
+.panel-title{display:flex;align-items:center;gap:8px;min-height:24px;margin:0 0 6px}.panel-title .ico{font-size:20px;color:var(--accent);width:23px;text-align:center;flex:none}.panel-title .ico.purple{color:var(--accent2)}.panel-title h2{font-size:clamp(12px,1.02vw,16px);margin:0;font-weight:750;white-space:nowrap}.panel-title small{font-size:10px;color:var(--muted);font-weight:400}.panel-tag{margin-left:auto;border:1px solid var(--line);border-radius:12px;padding:3px 7px;font-size:8px;color:var(--muted);letter-spacing:.6px;white-space:nowrap}
+.table-wrap{flex:1;min-height:0;overflow:hidden}table{width:100%;height:auto;border-collapse:collapse;table-layout:fixed;font-size:clamp(8px,.69vw,11px);white-space:nowrap}thead{background:var(--surface2)}th{color:var(--muted);font-weight:650;text-align:center;padding:8px 4px;border-bottom:1px solid var(--line)}td{padding:9px 4px;border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent);text-align:center;overflow:hidden;text-overflow:ellipsis}th:nth-child(1),td:nth-child(1){width:7%}th:nth-child(2),td:nth-child(2){width:27%;text-align:left}tbody tr{cursor:pointer;transition:background .18s,box-shadow .18s}tbody tr:hover{background:color-mix(in srgb,var(--accent) 9%,transparent)}tbody tr.selected{background:linear-gradient(90deg,color-mix(in srgb,var(--accent2) 28%,var(--surface)),color-mix(in srgb,var(--accent) 11%,var(--surface)));font-weight:750;box-shadow:inset 3px 0 var(--accent2)}tbody tr:focus{outline:2px solid var(--accent);outline-offset:-2px}
+.selected-body{display:flex;align-items:center;gap:12px;flex:1;min-height:0}.model-graphic{width:35%;height:100%;min-width:94px;max-height:215px;border:1px solid var(--line);border-radius:11px;background:radial-gradient(circle,color-mix(in srgb,var(--accent2) 14%,var(--surface)),var(--surface));position:relative;display:grid;place-items:center}.hex-stack{position:absolute;width:76px;height:48px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transform:rotate(0deg);filter:drop-shadow(0 7px 7px #0006)}.hex-stack.one{background:linear-gradient(135deg,#e06bff,#7027d6);top:24%}.hex-stack.two{background:linear-gradient(135deg,#a95bff,#3151d5);top:39%}.hex-stack.three{background:linear-gradient(135deg,#35f2d1,#007caa);top:54%}.model-info{font-size:clamp(8px,.69vw,11px);line-height:1.65;min-width:0;flex:1}.model-info div{display:grid;grid-template-columns:minmax(70px,100px) 7px minmax(0,1fr);gap:3px}.model-info span:first-child{color:var(--muted)}.model-info span:last-child{overflow-wrap:anywhere}
+.metric-layout{display:grid;grid-template-columns:minmax(100px,.72fr) minmax(0,1.35fr);gap:9px;flex:1;min-height:0;align-items:stretch}.metric-legend{display:flex;flex-direction:column;justify-content:space-around;min-height:0}.metric-item{display:flex;align-items:center;gap:7px;min-width:0;font-size:clamp(9px,.7vw,11px);color:var(--text);padding:2px 4px;border-radius:6px;transition:background .18s}.metric-item:hover{background:color-mix(in srgb,var(--accent) 10%,transparent)}.metric-item .mini-icon{width:19px;flex:none;text-align:center;font-size:15px;color:var(--accent)}.metric-item:nth-child(even) .mini-icon{color:var(--accent2)}.metric-item b{margin-left:auto;font-variant-numeric:tabular-nums;font-size:clamp(9px,.72vw,11px)}.chart-area{position:relative;flex:1;min-height:0;width:100%}.chart-area canvas{width:100%!important;height:100%!important}
+.matrix-layout{flex:1;min-height:0;display:grid;grid-template-columns:25px 1fr 27px;align-items:center;gap:7px}.axis-y{writing-mode:vertical-rl;transform:rotate(180deg);font-size:10px;color:var(--muted);text-align:center}.matrix-main{display:grid;grid-template-columns:58px minmax(0,1fr);align-items:center;gap:5px}.row-labels{height:min(16vh,138px);min-height:78px;display:flex;flex-direction:column;justify-content:space-around;text-align:right;color:var(--muted);font-size:10px}.matrix{height:min(16vh,138px);min-height:78px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;border-radius:8px;overflow:hidden;border:1px solid var(--line)}.cell{display:grid;place-items:center;font-size:clamp(16px,1.45vw,23px);font-weight:800;border:1px solid var(--bg);cursor:help}.cell.good{background:linear-gradient(135deg,var(--accent),color-mix(in srgb,var(--accent) 48%,var(--surface)));color:#04202a}.cell.bad{background:linear-gradient(135deg,color-mix(in srgb,var(--accent2) 85%,var(--surface)),color-mix(in srgb,var(--accent2) 30%,var(--surface)));color:#fff}.col-labels{display:flex;justify-content:space-around;grid-column:2;margin-top:4px;font-size:9px;color:var(--muted)}.axis-x{text-align:center;grid-column:2;font-size:10px;margin-top:4px}.scale{height:min(16vh,138px);min-height:78px;display:flex;flex-direction:column;justify-content:space-between;color:var(--muted);font-size:8px}.scale i{height:2px;background:var(--accent);width:12px}.note{font-size:8px;color:var(--muted);text-align:center;margin:3px 0 0}
+.footer{display:flex;justify-content:space-between;gap:10px;color:var(--muted);font-size:8px;white-space:nowrap;overflow:hidden}.footer span:last-child{color:var(--gold)}
+/* Matched palette with Page 1 theme cycle */
+body[data-theme=dark]{color-scheme:dark}
+body[data-theme=white]{color-scheme:light;--bg:#f3f6fa;--surface:#fff;--surface2:#edf3f8;--line:#d7e0ea;--text:#1e2937;--muted:#657589;--accent:#2878b9;--accent2:#6d62bd;--green:#27866e;--gold:#c78a29;--chartText:#34465b;--tooltip:#fff;--grid:rgba(52,70,91,.09)}
+body[data-theme=cream]{color-scheme:light;--bg:#f4eddf;--surface:#fffaf1;--surface2:#f5ead9;--line:#d8c4a9;--text:#3d2d21;--muted:#806b57;--accent:#98704d;--accent2:#ad805b;--green:#71866b;--gold:#b18a4c;--chartText:#594331;--tooltip:#fffaf1;--grid:rgba(89,67,49,.09)}
+body[data-theme=white] .cell.good,body[data-theme=cream] .cell.good{color:#fff}
+@media(max-height:820px) and (min-width:901px){#modelApp{grid-template-rows:58px 66px minmax(0,1fr) 12px;gap:5px;padding:6px 12px 4px}.panel{padding:7px 9px}.panel-title{margin-bottom:4px}.summary-kpi{height:52px}.table-wrap td{padding:7px 3px}.hex-stack{width:66px;height:42px}}
+@media(max-width:1250px) and (min-width:901px){#modelApp{padding:7px 10px;gap:5px}.brand{min-width:210px}.headtitle{min-width:185px}.headtitle b{font-size:18px}.nav{padding:8px;font-size:9px}.heading-left{min-width:320px}.heading-left p{max-width:230px}.summary-kpis{gap:5px}.summary-kpi{padding:6px}.panels{gap:6px}.panel{padding:7px}.metric-layout{grid-template-columns:95px 1fr;gap:5px}.model-graphic{min-width:78px}.model-info{font-size:8px}}
+@media(max-width:900px){html,body{height:auto;min-height:100%;overflow:auto}#modelApp{height:auto;min-height:100dvh;display:flex;flex-direction:column;overflow:visible;padding:9px;gap:9px}header{height:auto;min-height:62px;flex-wrap:wrap;padding:5px 4px 10px;gap:9px}.brand{min-width:180px}.headtitle{display:none}.headright{width:100%;order:3;overflow-x:auto;margin:0}.page-heading{align-items:flex-start;flex-direction:column}.heading-left{min-width:0;flex-wrap:wrap}.heading-left p{max-width:none;width:100%}.summary-kpis{width:100%;max-width:none;grid-template-columns:repeat(4,minmax(0,1fr))}.panels{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto}.panel{height:255px}.panels .panel:last-child{grid-column:span 2}.footer{white-space:normal;flex-wrap:wrap}}
+@media(max-width:600px){.brand{min-width:0}.brandname{font-size:20px}.logo{width:42px;height:42px}.summary-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:1fr}.panels .panel,.panels .panel:last-child{grid-column:auto;height:238px}.heading-left h1{font-size:25px}.heading-divider{display:none}.panel-title h2{font-size:14px}.footer{font-size:7px}}
+
+.table-wrap{flex:0 0 auto;overflow:visible}
+.table-insights{margin-top:auto;min-height:0;padding:9px 10px 8px;border:1px solid color-mix(in srgb,var(--accent) 32%,var(--line));border-radius:10px;background:linear-gradient(110deg,color-mix(in srgb,var(--accent) 8%,var(--surface2)),color-mix(in srgb,var(--accent2) 7%,var(--surface)));box-shadow:inset 0 1px 0 rgba(255,255,255,.035),0 5px 16px color-mix(in srgb,var(--accent) 7%,transparent)}
+.table-insights-head{display:flex;align-items:center;gap:7px;margin-bottom:7px;font-size:10px;color:var(--text)}
+.table-insights-head>span{font-size:15px;color:var(--accent2)}
+.table-insights-head small{margin-left:auto;color:var(--muted);font-size:7px;letter-spacing:1px}
+.table-insight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.table-insight{min-width:0;padding:7px 8px;border-radius:7px;background:color-mix(in srgb,var(--surface) 82%,transparent);border:1px solid color-mix(in srgb,var(--line) 75%,transparent)}
+.table-insight strong{display:block;font-size:clamp(9px,.75vw,11px);color:var(--accent);margin-bottom:3px}
+.table-insight span{display:block;font-size:clamp(8px,.62vw,9px);line-height:1.3;color:var(--muted)}
+.summary-kpi{position:relative;isolation:isolate;overflow:hidden;box-shadow:0 7px 20px rgba(0,0,0,.17),0 0 0 1px color-mix(in srgb,var(--accent) 8%,transparent),0 0 18px color-mix(in srgb,var(--accent) 13%,transparent),inset 0 1px 0 rgba(255,255,255,.08);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.summary-kpi:before{content:"";position:absolute;inset:-1px;z-index:-1;background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 12%,transparent),transparent 46%,color-mix(in srgb,var(--accent2) 10%,transparent));opacity:.75;pointer-events:none}
+.summary-kpi:after{content:"";position:absolute;top:-70%;left:-45%;width:34%;height:240%;transform:rotate(25deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.09),transparent);transition:left .55s ease;pointer-events:none}
+.summary-kpi:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 10px 25px rgba(0,0,0,.22),0 0 22px color-mix(in srgb,var(--accent) 22%,transparent),inset 0 1px 0 rgba(255,255,255,.12)}
+.summary-kpi:hover:after{left:125%}
+.summary-kpi.best{box-shadow:0 7px 22px rgba(0,0,0,.18),0 0 0 1px color-mix(in srgb,var(--accent2) 16%,transparent),0 0 22px color-mix(in srgb,var(--accent2) 22%,transparent),inset 0 1px 0 rgba(255,255,255,.1)}
+.summary-kpi .ico{filter:drop-shadow(0 0 7px currentColor);text-shadow:0 0 12px currentColor}
+@media(max-height:820px) and (min-width:901px){.table-insights{padding:6px 8px}.table-insights-head{margin-bottom:4px}.table-insight{padding:5px 6px}.table-insight-grid{gap:5px}}
+@media(max-width:900px){.table-wrap{flex:0 0 auto;overflow-x:auto}.table-insights{margin-top:10px}.table-insight-grid{grid-template-columns:1fr}}
+.headright a.nav{display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}.headright a.nav:hover{border-color:var(--accent);color:var(--text)}.headright a.nav:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+.headright a.nav{display:inline-flex;align-items:center;text-decoration:none;justify-content:center;cursor:pointer;transition:border-color .2s ease,color .2s ease,box-shadow .2s ease}
+.headright a.nav:hover{border-color:var(--accent);color:var(--text);box-shadow:0 0 12px color-mix(in srgb,var(--accent) 20%,transparent)}
+.headright a.nav:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:1200px){.headright .nav{display:inline-flex}}
+@media(max-width:760px){.headright{flex-wrap:wrap;justify-content:flex-end}.headright .nav{display:inline-flex;padding:7px 9px;font-size:9px}.headright{gap:5px}}
+
+
+.headright a.nav{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.headright a.nav:hover{border-color:var(--accent);color:var(--text);box-shadow:0 0 12px color-mix(in srgb,var(--accent) 22%,transparent)}
+.headright a.nav:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:1200px){.headright .nav{display:inline-flex}}
+@media(max-width:760px){header{flex-wrap:wrap}.headright{flex-wrap:wrap;justify-content:flex-end}.headright .nav{display:inline-flex;padding:7px 9px;font-size:9px}.headright{gap:5px}}
+
+
+/* 3D layered model mark: bevelled hexagonal prisms with depth and lighting */
+.model-graphic{
+  perspective:900px;
+  overflow:hidden;
+  isolation:isolate;
+  background:
+    radial-gradient(ellipse at 50% 38%,color-mix(in srgb,var(--accent2) 18%,transparent),transparent 58%),
+    linear-gradient(145deg,var(--surface2),var(--surface));
+}
+.model-graphic:before{
+  content:"";position:absolute;inset:12% 13%;
+  background:radial-gradient(ellipse,color-mix(in srgb,var(--accent) 15%,transparent),transparent 68%);
+  filter:blur(12px);pointer-events:none
+}
+.hex-stack{
+  width:92px;height:57px;left:50%;
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+  transform:translateX(-50%) rotateX(24deg) rotateZ(0deg);
+  border:0;
+  filter:drop-shadow(0 11px 8px #0008);
+  animation:hexFloat 4.8s ease-in-out infinite;
+}
+.hex-stack:before{
+  content:"";position:absolute;inset:0;
+  clip-path:polygon(0 25%,50% 50%,100% 25%,100% 75%,50% 100%,0 75%);
+  background:linear-gradient(90deg,#0005,transparent 48%,#fff2);
+}
+.hex-stack:after{
+  content:"";position:absolute;inset:0;
+  clip-path:polygon(0 25%,50% 0,100% 25%,50% 50%);
+  background:linear-gradient(135deg,#ffffff66,transparent 72%);
+  border-top:1px solid #ffffff55;
+}
+.hex-stack.one{top:27%;background:linear-gradient(135deg,#e66bff 0%,#a52ee9 48%,#6120b6 100%);animation-delay:0s}
+.hex-stack.two{top:42%;background:linear-gradient(135deg,#b66aff 0%,#704be9 52%,#3434b8 100%);animation-delay:.16s}
+.hex-stack.three{top:57%;background:linear-gradient(135deg,#49f5d8 0%,#12cbbd 48%,#087a9d 100%);animation-delay:.32s}
+@keyframes hexFloat{
+  0%,100%{margin-top:0;filter:drop-shadow(0 10px 7px #0008)}
+  50%{margin-top:-5px;filter:drop-shadow(0 15px 10px #0009) brightness(1.08)}
+}
+@media(prefers-reduced-motion:reduce){.hex-stack{animation:none}}
+
+
+#modelRows tr{cursor:pointer;transition:background .18s ease,box-shadow .18s ease}
+#modelRows tr:hover{background:color-mix(in srgb,var(--accent) 12%,var(--surface2))}
+#modelRows tr.selected{background:linear-gradient(90deg,color-mix(in srgb,var(--accent2) 24%,var(--surface)),color-mix(in srgb,var(--accent) 13%,var(--surface)));box-shadow:inset 3px 0 0 var(--accent2)}
+#modelRows tr:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+
+
+/* Requested minimal fixes: KPI text fit + table-only scrolling */
+.page-heading{min-width:0}
+.heading-left{flex:0 1 auto;min-width:0}
+.summary-kpis{flex:1 1 0;min-width:0;max-width:none;grid-template-columns:repeat(4,minmax(0,1fr))}
+.summary-kpi{min-width:0;overflow:hidden;gap:7px;padding-left:8px;padding-right:8px}
+.summary-kpi>div{flex:1 1 0;min-width:0}
+.summary-kpi b{display:block;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.08;font-size:clamp(12px,1.1vw,19px)}
+.summary-kpi small{white-space:normal;overflow-wrap:anywhere;line-height:1.15}
+
+/* Keep panel/card dimensions intact; scroll long comparison table inside its own area */
+.table-wrap{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-gutter:stable}
+.table-wrap table{height:auto}
+.table-insights{flex:0 0 auto;margin-top:8px}
+@media(max-width:900px){
+ .summary-kpis{width:100%;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .table-wrap{overflow-x:auto;overflow-y:auto}
+}
+@media(max-width:600px){
+ .summary-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+</style></head><body data-theme="dark"><div id="modelApp"><header>
+ <div class="brand"><div class="logo" aria-label="DATHEON logo">
+      <svg viewBox="0 0 64 64" role="img" aria-hidden="true">
+       <defs><linearGradient id="brandBars" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#13b8c9"/><stop offset="1" stop-color="#20f0d1"/></linearGradient></defs>
+       <rect x="7" y="36" width="11" height="21" rx="5" fill="url(#brandBars)"/>
+       <rect x="26" y="21" width="11" height="36" rx="5" fill="url(#brandBars)"/>
+       <rect x="45" y="5" width="11" height="52" rx="5" fill="url(#brandBars)"/>
+      </svg></div><div><div class="brandname">DATHEON</div><div class="tag">DATA SCIENCE PROJECT</div></div></div>
+ <div class="vline"></div><div class="headtitle"><b>Customer Churn Intelligence</b><small>ML-Powered Churn Prediction & Customer Retention Analytics</small></div>
+ <div class="headright">
+  <a class="nav" href="index.html">▥ Report Dashboard</a>
+  <a class="nav active" href="model.html" aria-current="page">⌁ Model Analysis</a>
+  <a class="nav" href="predictions.html">◎ Predictions</a>
+  <a class="nav" href="insights.html">♧ Insights</a>
+  <button type="button" class="theme-cycle" id="themeCycle" aria-label="Cycle dashboard theme">◐ <span>Midnight Dark</span> <b>↻</b></button>
+ </div></header>
+<section class="page-heading">
+ <div class="heading-left">
+  <svg class="hex-logo" viewBox="0 0 64 64" aria-label="DATHEON hexagon model mark"><defs><linearGradient id="hexg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d05bff"/><stop offset="1" stop-color="#6b46e8"/></linearGradient></defs><path d="M32 4 58 18v28L32 60 6 46V18Z" fill="none" stroke="url(#hexg)" stroke-width="5"/><path d="m32 14 17 9-17 9-17-9Z" fill="#c45cff"/><path d="m15 27 17 9v17L15 44Z" fill="#7546d9"/><path d="m49 27-17 9v17l17-9Z" fill="#22cbd2"/></svg>
+  <h1>Model Analysis</h1><span class="heading-divider"></span>
+  <p>Compare, evaluate and interpret machine learning models to identify the best performing model for customer churn prediction.</p>
+ </div>
+ <div class="summary-kpis">
+  <div class="summary-kpi best"><span class="ico">♜</span><div><b id="selectedKpiModel">XGBoost</b><small>Selected Model</small></div></div>
+  <div class="summary-kpi"><span class="ico">◎</span><div><b id="selectedKpiAccuracy">0.864</b><small>Selected Accuracy</small></div></div>
+  <div class="summary-kpi"><span class="ico">⌁</span><div><b id="selectedKpiAuc">0.919</b><small>Selected ROC-AUC</small></div></div>
+  <div class="summary-kpi"><span class="ico">▤</span><div><b>7,043</b><small>Dataset Samples</small></div></div>
+ </div>
+</section>
+<main class="panels">
+ <article class="panel">
+  <div class="panel-title"><span class="ico">▥</span><h2>Model Comparison <small>(Test Set)</small></h2><span class="panel-tag">SELECT A MODEL</span></div>
+  <div class="table-wrap"><table aria-label="Machine learning model comparison"><thead><tr><th>#</th><th>Model</th><th>Accuracy ↑</th><th>Precision</th><th>Recall</th><th>F1</th><th>AUC</th></tr></thead><tbody id="modelRows"></tbody></table></div>
+  <section class="table-insights" aria-live="polite">
+   <div class="table-insights-head"><span>✦</span><b>Selected Model Insights</b><small>LIVE COMPARISON</small></div>
+   <div class="table-insight-grid" id="tableInsights"></div>
+  </section>
+ </article>
+ <article class="panel">
+  <div class="panel-title"><span class="ico purple">♜</span><h2>Selected Model — <span id="selectedName">XGBoost</span></h2></div>
+  <div class="selected-body"><div class="model-graphic" aria-hidden="true"><i class="hex-stack one"></i><i class="hex-stack two"></i><i class="hex-stack three"></i></div><div class="model-info" id="modelInfo"></div></div>
+ </article>
+ <article class="panel">
+  <div class="panel-title"><span class="ico">⌁</span><h2>Evaluation Metrics <small>(<span id="metricName">XGBoost</span>)</small></h2></div>
+  <div class="metric-layout"><div class="metric-legend" id="metricLegend"></div><div class="chart-area"><canvas id="metricsChart" aria-label="Selected model evaluation metric chart"></canvas></div></div>
+ </article>
+ <article class="panel">
+  <div class="panel-title"><span class="ico">⊞</span><h2>Confusion Matrix <small>(Reference XGBoost)</small></h2><span class="panel-tag">CLASSIFICATION</span></div>
+  <div class="matrix-layout"><div class="axis-y">Actual</div><div class="matrix-main"><div class="row-labels"><span>Not Churn</span><span>Churn</span></div><div class="matrix"><div class="cell good" title="True negatives: 1,408 customers correctly predicted as Not Churn" data-tip="True Negative · 1,408">1,408</div><div class="cell bad" title="False positives: 189 customers incorrectly predicted as Churn" data-tip="False Positive · 189">189</div><div class="cell bad" title="False negatives: 245 customers incorrectly predicted as Not Churn" data-tip="False Negative · 245">245</div><div class="cell good" title="True positives: 1,201 customers correctly predicted as Churn" data-tip="True Positive · 1,201">1,201</div></div><div class="col-labels"><span>Not Churn</span><span>Churn</span></div><div class="axis-x">Predicted</div></div><div class="scale"><span>1,500</span><i></i><span>750</span><i></i><span>0</span></div></div>
+  <p class="note">Reference matrix values supplied in the design; not aligned to the 1,409-row test split.</p>
+ </article>
+ <article class="panel">
+  <div class="panel-title"><span class="ico purple">⌁</span><h2>ROC Curve Comparison</h2><span class="panel-tag">AUC LEGEND</span></div>
+  <div class="chart-area"><canvas id="rocChart" aria-label="ROC curve comparison for four candidate models"></canvas></div>
+ </article>
+ <article class="panel">
+  <div class="panel-title"><span class="ico">▥</span><h2>Feature Importance <small>(Reference XGBoost)</small></h2></div>
+  <div class="chart-area"><canvas id="importanceChart" aria-label="Feature importance horizontal bar chart"></canvas></div>
+ </article>
+</main>
+<footer class="footer"><span>DATHEON · CUSTOMER CHURN INTELLIGENCE</span><span>Telco Customer Churn · 7,043 records</span><span>Metrics shown are supplied reference values; validate with trained model output.</span></footer>
+</div>
+<script>
+const models=[
+{name:'Logistic Regression',accuracy:.802,precision:.789,recall:.763,f1:.776,auc:.877,file:'logistic_regression.joblib'},
+{name:'Decision Tree',accuracy:.818,precision:.807,recall:.781,f1:.794,auc:.884,file:'decision_tree.joblib'},
+{name:'Random Forest',accuracy:.861,precision:.848,recall:.828,f1:.838,auc:.912,file:'random_forest.joblib'},
+{name:'XGBoost',accuracy:.864,precision:.841,recall:.828,f1:.834,auc:.919,file:'best_churn_model.joblib'}];
+const featureRows=[['Tenure',.278],['Monthly Charges',.184],['Contract',.149],['Internet Service',.118],['Total Charges',.083],['Payment Method',.060],['Online Security',.044],['Tech Support',.041]];
+const metricDefs=[['◎','Accuracy','accuracy'],['▱','Precision','precision'],['▥','Recall','recall'],['ϟ','F1-Score','f1'],['⌁','ROC-AUC','auc']];
+let selected=3,charts={};
+const $=id=>document.getElementById(id),fmt=n=>Number(n).toFixed(3);
+function palette(){const s=getComputedStyle(document.body);return{cyan:s.getPropertyValue('--accent').trim(),purple:s.getPropertyValue('--accent2').trim(),green:s.getPropertyValue('--green').trim(),gold:s.getPropertyValue('--gold').trim(),text:s.getPropertyValue('--chartText').trim(),muted:s.getPropertyValue('--muted').trim(),grid:s.getPropertyValue('--grid').trim(),tooltip:getComputedStyle(document.body).getPropertyValue('--tooltip').trim()};}
+function renderRows(){$('modelRows').innerHTML=models.map((m,i)=>`<tr tabindex="0" role="button" aria-label="Select ${m.name}" data-index="${i}" class="${i===selected?'selected':''}"><td>0${i+1}</td><td>${m.name}${i===3?'　🏆':''}</td><td>${fmt(m.accuracy)}</td><td>${fmt(m.precision)}</td><td>${fmt(m.recall)}</td><td>${fmt(m.f1)}</td><td>${fmt(m.auc)}</td></tr>`).join('');document.querySelectorAll('#modelRows tr').forEach(r=>{const pick=()=>selectModel(+r.dataset.index);r.addEventListener('click',pick);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick();}});});}
+function renderMetricLegend(m){$('metricLegend').innerHTML=metricDefs.map(([icon,label,key],i)=>`<div class="metric-item" title="${label}: ${fmt(m[key])}"><span class="mini-icon">${icon}</span><span>${label}</span><b>${fmt(m[key])}</b></div>`).join('');}
+function renderTableInsights(m){
+ const aucRank=[...models].sort((a,b)=>b.auc-a.auc).findIndex(x=>x.name===m.name)+1;
+ const accRank=[...models].sort((a,b)=>b.accuracy-a.accuracy).findIndex(x=>x.name===m.name)+1;
+ const best=models.reduce((a,b)=>a.auc>b.auc?a:b);
+ const gap=Math.abs(m.precision-m.recall);
+ const cards=[
+  [`AUC rank · ${aucRank}/4`,aucRank===1?'Highest ROC-AUC among evaluated models.':`${fmt(m.auc)} AUC; ${fmt(best.auc-m.auc)} below ${best.name}.`],
+  [`Accuracy · ${accRank}/4`,`${(m.accuracy*100).toFixed(1)}% accuracy in the supplied comparison.`],
+  [`Precision–recall gap · ${fmt(gap)}`,gap<.02?'Precision and recall are closely balanced.':gap>.05?'Noticeable precision/recall trade-off; review error costs.':'Moderate difference between precision and recall.']
+ ];
+ $('tableInsights').innerHTML=cards.map(([head,body])=>`<div class="table-insight"><strong>${head}</strong><span>${body}</span></div>`).join('');
+}
+function selectModel(i){selected=i;const m=models[i];
+ try{localStorage.setItem('datheon.selectedModel.v1',JSON.stringify({name:m.name,accuracy:m.accuracy,precision:m.precision,recall:m.recall,f1:m.f1,auc:m.auc,threshold:.50,file:m.file,trainSamples:5634,testSamples:1409,updatedAt:Date.now()}));}catch(_){}
+ $('selectedName').textContent=m.name;$('selectedKpiModel').textContent=m.name;$('selectedKpiAccuracy').textContent=fmt(m.accuracy);$('selectedKpiAuc').textContent=fmt(m.auc);$('metricName').textContent=m.name;$('modelInfo').innerHTML=`<div><span>Algorithm</span><b>:</b><span>${m.name} Classifier</span></div><div><span>Model File</span><b>:</b><span>${m.file}</span></div><div><span>Train Samples</span><b>:</b><span>5,634</span></div><div><span>Test Samples</span><b>:</b><span>1,409</span></div><div><span>Threshold</span><b>:</b><span>0.50</span></div><div><span>Accuracy</span><b>:</b><span>${fmt(m.accuracy)}</span></div><div><span>ROC-AUC</span><b>:</b><span>${fmt(m.auc)}</span></div>`;renderRows();renderMetricLegend(m);renderTableInsights(m);if(charts.metrics){charts.metrics.data.datasets[0].data=[m.accuracy,m.precision,m.recall,m.f1,m.auc];charts.metrics.update();}}
+function commonOptions(){const p=palette();return{responsive:true,maintainAspectRatio:false,animation:{duration:350},plugins:{legend:{display:false},tooltip:{enabled:true,backgroundColor:p.tooltip,titleColor:p.text,bodyColor:p.text,borderColor:p.cyan,borderWidth:1,padding:9,displayColors:true,callbacks:{label:c=>` ${c.dataset.label||c.label}: ${typeof c.raw==='number'?c.raw.toFixed(3):JSON.stringify(c.raw)}`}}}};}
+function drawCharts(){const p=palette(),base=commonOptions();
+charts.metrics=new Chart($('metricsChart'),{type:'bar',data:{labels:metricDefs.map(x=>x[1]),datasets:[{label:'Score',data:[.864,.841,.828,.834,.919],backgroundColor:[p.cyan,p.purple,p.cyan,p.purple,p.cyan],borderRadius:6,barThickness:15}]},options:{...base,indexAxis:'y',layout:{padding:{right:3}},scales:{x:{min:0,max:1,grid:{color:p.grid},ticks:{color:p.muted,font:{size:8},stepSize:.2}},y:{display:false,grid:{display:false}}}}});
+const roc=auc=>Array.from({length:51},(_,i)=>{const x=i/50;const exponent=auc/(1-auc);return{x,y:Math.min(1,1-Math.pow(1-x,exponent))};});
+charts.roc=new Chart($('rocChart'),{type:'line',data:{datasets:models.map((m,i)=>({label:`${m.name} · AUC ${fmt(m.auc)}`,data:roc(m.auc),borderColor:[p.green,p.gold,p.purple,p.cyan][i],backgroundColor:'transparent',borderWidth:i===3?2.8:2,pointRadius:0,pointHitRadius:8,tension:.15}))},options:{...base,parsing:false,interaction:{mode:'nearest',intersect:false},scales:{x:{type:'linear',min:0,max:1,title:{display:true,text:'False Positive Rate',color:p.text,font:{size:9}},grid:{color:p.grid},ticks:{color:p.muted,font:{size:8},maxTicksLimit:5}},y:{min:0,max:1,title:{display:true,text:'True Positive Rate',color:p.text,font:{size:9}},grid:{color:p.grid},ticks:{color:p.muted,font:{size:8},maxTicksLimit:5}}},plugins:{...base.plugins,legend:{display:true,position:'bottom',labels:{color:p.text,boxWidth:11,boxHeight:7,padding:8,font:{size:8},usePointStyle:true,pointStyle:'line'}},tooltip:{...base.plugins.tooltip,callbacks:{title:items=>items[0]?.dataset.label||'ROC',label:c=>` FPR ${c.parsed.x.toFixed(2)} · TPR ${c.parsed.y.toFixed(2)}`}}}}});
+charts.importance=new Chart($('importanceChart'),{type:'bar',data:{labels:featureRows.map(x=>x[0]),datasets:[{label:'Importance score',data:featureRows.map(x=>x[1]),backgroundColor:featureRows.map((_,i)=>i===0?p.cyan:i%2?p.purple:p.green),borderRadius:5,barThickness:13}]},options:{...base,indexAxis:'y',layout:{padding:{right:28}},scales:{x:{min:0,max:.31,grid:{color:p.grid},ticks:{color:p.muted,font:{size:8},stepSize:.05}},y:{grid:{display:false},ticks:{color:p.text,font:{size:9}}}},plugins:{...base.plugins,tooltip:{...base.plugins.tooltip,callbacks:{label:c=>` Importance: ${c.raw.toFixed(3)} (${(c.raw*100).toFixed(1)}%)`}}}}});
+}
+const datheonThemes=['dark','white','cream'];
+let datheonThemeIndex=0;
+
+function applyTheme(id, persist=true){
+  const safeId=datheonThemes.includes(id)?id:'dark';
+  document.body.dataset.theme=safeId;
+  datheonThemeIndex=datheonThemes.indexOf(safeId);
+  const names={dark:'Midnight Dark',white:'Pure White',cream:'Vanilla Cream'};
+  $('themeCycle').innerHTML=`◐ <span>${names[safeId]}</span> <b>↻</b>`;
+  if(persist){try{localStorage.setItem('datheon-theme',safeId);}catch(_){}}
+  Object.values(charts).forEach(c=>{try{c.destroy();}catch(_){}});
+  charts={};
+  if(typeof Chart!=='undefined') drawCharts();
+  else {
+    document.querySelectorAll('.chart-area').forEach(el=>{
+      if(!el.querySelector('.chart-load-message')){
+        const msg=document.createElement('div');
+        msg.className='chart-load-message';
+        msg.textContent='Charts could not load. Check your internet connection and refresh.';
+        msg.style.cssText='padding:18px;text-align:center;color:var(--muted);font-size:12px';
+        el.appendChild(msg);
+      }
+    });
+  }
+}
+
+let savedTheme='dark';
+try{savedTheme=localStorage.getItem('datheon-theme')||'dark';}catch(_){}
+applyTheme(savedTheme,false);
+
+$('themeCycle').addEventListener('click',()=>{
+  const next=(datheonThemeIndex+1)%datheonThemes.length;
+  applyTheme(datheonThemes[next],true);
+});
+
+// Keep this page in sync when another DATHEON tab changes the shared theme.
+window.addEventListener('storage',event=>{
+  if(event.key==='datheon-theme' && event.newValue){
+    applyTheme(event.newValue,false);
+  }
+});
+
+renderRows();
+const reportLink=document.querySelector('.headright a[href="index.html"]');
+if(reportLink){
+ reportLink.addEventListener('click',function(event){
+  event.preventDefault();
+  const m=models[selected];
+  const payload={
+   name:m.name,accuracy:m.accuracy,precision:m.precision,recall:m.recall,
+   f1:m.f1,auc:m.auc,threshold:.50,file:m.file,
+   trainSamples:5634,testSamples:1409
+  };
+  try{localStorage.setItem('datheon.selectedModel.v1',JSON.stringify(payload));}catch(_){}
+  const destination=new URL('index.html',window.location.href);
+  destination.searchParams.set('selectedModel',JSON.stringify(payload));
+  window.location.assign(destination.href);
+ });
+}
+
+selectModel(3);if(typeof Chart!=='undefined'&&!charts.metrics)drawCharts();
+</script></body></html>

@@ -1,0 +1,6 @@
+business_area,evidence_to_check,possible_action,success_measure,caution
+Early customer lifecycle,Churn rate and customer count in the shortest tenure groups.,Test an onboarding and first-month support programme.,Early-tenure churn rate and onboarding completion.,A tenure association does not prove onboarding is the cause.
+Contract strategy,Churn rate and churned customer count by Contract.,Test suitable contract education or renewal offers.,Renewal rate and segment churn rate.,Contract choice may relate to other customer differences.
+Payment experience,Churn rate by PaymentMethod and segment size.,Investigate payment friction and offer payment support.,Payment success rate and churn rate.,The dataset does not explain why customers chose a payment method.
+Service experience,Service-category churn rates and customer counts.,"Investigate service quality, support, and customer feedback.",Support resolution time and service-related complaints.,Service-category differences are observational.
+Pricing and value,MonthlyCharges distributions and churn rates.,Test transparent plan reviews and value communication.,"Retention, plan changes, and customer satisfaction.",Higher charges alone do not establish price sensitivity.

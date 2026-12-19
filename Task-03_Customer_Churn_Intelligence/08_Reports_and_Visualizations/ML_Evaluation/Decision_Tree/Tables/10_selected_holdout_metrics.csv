@@ -1,0 +1,2 @@
+partition,candidate,threshold,accuracy,precision_churn,recall_churn,f1_churn,roc_auc,pr_auc_average_precision
+Holdout validation,gini_ccp_alpha_0.0005878800869,0.25,0.7657497781721384,0.5461741424802111,0.6923076923076923,0.6106194690265486,0.8070985410304882,0.5848314522016937

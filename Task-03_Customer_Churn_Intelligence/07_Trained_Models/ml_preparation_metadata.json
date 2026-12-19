@@ -1,0 +1,64 @@
+{
+  "project": "DATHEON Customer Churn Intelligence",
+  "notebook": "01_Feature_Engineering.ipynb",
+  "dataset_source": "D:\\Datheon-ML-Data-Science-Internship\\Task-03_Customer_Churn_Intelligence\\01_Dataset\\processed\\cleaned_data.csv",
+  "data_source_label": "Processed / cleaned dataset",
+  "target": "Churn",
+  "target_mapping": {
+    "No": 0,
+    "Yes": 1
+  },
+  "identifier_columns_excluded": [
+    "customerID"
+  ],
+  "engineered_features": [
+    {
+      "feature": "TenureGroup",
+      "logic": "Bins tenure into lifecycle bands",
+      "business_reason": "Customer lifecycle behavior may differ by tenure stage"
+    },
+    {
+      "feature": "ServicesCount",
+      "logic": "Counts 'Yes' across: PhoneService, MultipleLines, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies",
+      "business_reason": "Summarizes breadth of subscribed services"
+    },
+    {
+      "feature": "HasInternetService",
+      "logic": "Yes when InternetService is not 'No'; missing remains missing",
+      "business_reason": "Separates internet subscribers from non-subscribers"
+    }
+  ],
+  "numeric_features": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "ServicesCount"
+  ],
+  "categorical_features": [
+    "gender",
+    "Partner",
+    "Dependents",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "TenureGroup",
+    "HasInternetService"
+  ],
+  "encoded_feature_count": 53,
+  "train_rows": 5634,
+  "test_rows": 1409,
+  "test_size": 0.2,
+  "random_state": 42,
+  "preprocessing_fit_partition": "training_only",
+  "classifier_trained": false
+}

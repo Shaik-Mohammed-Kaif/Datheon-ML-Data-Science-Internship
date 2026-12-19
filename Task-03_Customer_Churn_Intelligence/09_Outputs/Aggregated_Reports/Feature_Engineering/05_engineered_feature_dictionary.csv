@@ -1,0 +1,4 @@
+feature,logic,business_reason
+TenureGroup,Bins tenure into lifecycle bands,Customer lifecycle behavior may differ by tenure stage
+ServicesCount,"Counts 'Yes' across: PhoneService, MultipleLines, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies",Summarizes breadth of subscribed services
+HasInternetService,Yes when InternetService is not 'No'; missing remains missing,Separates internet subscribers from non-subscribers

@@ -1,0 +1,5 @@
+error_type,definition,possible_business_effect,metric_to_monitor
+False Negative,"Actual churn = 1, predicted churn = 0",At-risk customer may not receive retention attention,Churn recall
+False Positive,"Actual churn = 0, predicted churn = 1",Unnecessary retention outreach or incentive cost,Churn precision
+True Positive,"Actual churn = 1, predicted churn = 1",At-risk customer correctly identified,Recall and precision
+True Negative,"Actual churn = 0, predicted churn = 0",Non-churning customer correctly identified,Specificity

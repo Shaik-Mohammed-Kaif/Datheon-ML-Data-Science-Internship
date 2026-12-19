@@ -1,0 +1,5 @@
+outcome,count,interpretation
+True Negative,805,Non-churn correctly predicted
+False Positive,230,Non-churn incorrectly flagged
+False Negative,103,Churn customer missed
+True Positive,271,Churn customer correctly identified

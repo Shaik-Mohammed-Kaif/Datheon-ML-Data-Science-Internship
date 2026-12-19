@@ -1,0 +1,4 @@
+Feature,Lower_Fence,Upper_Fence,Potential_Outlier_Count,Potential_Outlier_Percent
+tenure,-60.0,124.0,0,0.0
+MonthlyCharges,-46.02499999999999,171.375,0,0.0
+TotalCharges,-4683.525,8868.675,0,0.0

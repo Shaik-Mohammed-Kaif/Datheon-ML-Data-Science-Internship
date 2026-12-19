@@ -1,0 +1,54 @@
+feature,coefficient,odds_ratio,direction,absolute_coefficient,odds_change_pct,interpretation_note
+tenure,-1.1563483800289633,0.3146330058915684,Lower modeled churn odds,1.1563483800289633,-68.53669941084316,Modeled odds are lower for a one-unit feature increase / category contrast
+Contract_Two year,-0.8342252103153365,0.434210773166504,Lower modeled churn odds,0.8342252103153365,-56.578922683349596,Modeled odds are lower for a one-unit feature increase / category contrast
+InternetService_DSL,-0.7017600032428828,0.49571208070950545,Lower modeled churn odds,0.7017600032428828,-50.42879192904945,Modeled odds are lower for a one-unit feature increase / category contrast
+InternetService_Fiber optic,0.6775974654635073,1.9691411150295364,Higher modeled churn odds,0.6775974654635073,96.91411150295363,Modeled odds are higher for a one-unit feature increase / category contrast
+Contract_Month-to-month,0.644130452078238,1.9043304025742482,Higher modeled churn odds,0.644130452078238,90.43304025742482,Modeled odds are higher for a one-unit feature increase / category contrast
+MonthlyCharges,-0.6072486940968669,0.5448478519126095,Lower modeled churn odds,0.6072486940968669,-45.515214808739046,Modeled odds are lower for a one-unit feature increase / category contrast
+TenureGroup_13-24 months,-0.5123374382691184,0.5990935966276437,Lower modeled churn odds,0.5123374382691184,-40.09064033723563,Modeled odds are lower for a one-unit feature increase / category contrast
+TenureGroup_60+ months,0.384848181143904,1.4693912232116484,Higher modeled churn odds,0.384848181143904,46.93912232116484,Modeled odds are higher for a one-unit feature increase / category contrast
+PaperlessBilling_No,-0.32464051030328755,0.7227871414740261,Lower modeled churn odds,0.32464051030328755,-27.72128585259739,Modeled odds are lower for a one-unit feature increase / category contrast
+TenureGroup_49-60 months,0.2844817915355252,1.3290731126990825,Higher modeled churn odds,0.2844817915355252,32.90731126990825,Modeled odds are higher for a one-unit feature increase / category contrast
+ServicesCount,0.26826475133321154,1.307693307735386,Higher modeled churn odds,0.26826475133321154,30.769330773538606,Modeled odds are higher for a one-unit feature increase / category contrast
+TenureGroup_25-48 months,-0.25826381511901114,0.7723914366871608,Lower modeled churn odds,0.25826381511901114,-22.760856331283918,Modeled odds are lower for a one-unit feature increase / category contrast
+MultipleLines_No,-0.2451719866256949,0.7825699351047214,Lower modeled churn odds,0.2451719866256949,-21.74300648952786,Modeled odds are lower for a one-unit feature increase / category contrast
+OnlineBackup_No internet service,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+InternetService_No,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+OnlineSecurity_No internet service,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+StreamingMovies_No internet service,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+TechSupport_No internet service,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+StreamingTV_No internet service,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+DeviceProtection_No internet service,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+HasInternetService_No,-0.24487144793437277,0.7828051629946563,Lower modeled churn odds,0.24487144793437277,-21.71948370053437,Modeled odds are lower for a one-unit feature increase / category contrast
+Dependents_Yes,-0.23843565525322477,0.7878593812385903,Lower modeled churn odds,0.23843565525322477,-21.214061876140967,Modeled odds are lower for a one-unit feature increase / category contrast
+OnlineSecurity_Yes,-0.22389547056471443,0.7993986906959477,Lower modeled churn odds,0.22389547056471443,-20.06013093040523,Modeled odds are lower for a one-unit feature increase / category contrast
+TotalCharges,0.20148033519704112,1.2232121825997497,Higher modeled churn odds,0.20148033519704112,22.321218259974973,Modeled odds are higher for a one-unit feature increase / category contrast
+PaymentMethod_Electronic check,0.20010151351798763,1.2215267533445178,Higher modeled churn odds,0.20010151351798763,22.15267533445178,Modeled odds are higher for a one-unit feature increase / category contrast
+OnlineSecurity_No,0.19973293278531182,1.221076605081871,Higher modeled churn odds,0.19973293278531182,22.10766050818711,Modeled odds are higher for a one-unit feature increase / category contrast
+TechSupport_Yes,-0.19473461227427896,0.8230530572535156,Lower modeled churn odds,0.19473461227427896,-17.694694274648437,Modeled odds are lower for a one-unit feature increase / category contrast
+PaymentMethod_Credit card (automatic),-0.18618344206272122,0.8301213018499565,Lower modeled churn odds,0.18618344206272122,-16.987869815004352,Modeled odds are lower for a one-unit feature increase / category contrast
+StreamingTV_No,-0.1812705921022307,0.8342095976238635,Lower modeled churn odds,0.1812705921022307,-16.57904023761365,Modeled odds are lower for a one-unit feature increase / category contrast
+PhoneService_Yes,-0.18049140472332578,0.8348598565175553,Lower modeled churn odds,0.18049140472332578,-16.514014348244466,Modeled odds are lower for a one-unit feature increase / category contrast
+StreamingMovies_No,-0.18031523900832788,0.8350069431565329,Lower modeled churn odds,0.18031523900832788,-16.49930568434671,Modeled odds are lower for a one-unit feature increase / category contrast
+PaymentMethod_Bank transfer (automatic),-0.17605276712763937,0.8385737330423974,Lower modeled churn odds,0.17605276712763937,-16.142626695760264,Modeled odds are lower for a one-unit feature increase / category contrast
+TechSupport_No,0.17057207449489092,1.1859831279883692,Higher modeled churn odds,0.17057207449489092,18.598312798836925,Modeled odds are higher for a one-unit feature increase / category contrast
+TenureGroup_0-12 months,-0.16776270500505575,0.8455544567209474,Lower modeled churn odds,0.16776270500505575,-15.444554327905259,Modeled odds are lower for a one-unit feature increase / category contrast
+StreamingTV_Yes,0.1571080543228475,1.1701220438152347,Higher modeled churn odds,0.1571080543228475,17.012204381523468,Modeled odds are higher for a one-unit feature increase / category contrast
+StreamingMovies_Yes,0.15615270122894906,1.1690046979153514,Higher modeled churn odds,0.15615270122894906,16.900469791535144,Modeled odds are higher for a one-unit feature increase / category contrast
+Partner_No,-0.1489076342128781,0.861648698083741,Lower modeled churn odds,0.1489076342128781,-13.8351301916259,Modeled odds are lower for a one-unit feature increase / category contrast
+gender_Female,-0.1440980640060637,0.8658028398011188,Lower modeled churn odds,0.1440980640060637,-13.419716019888117,Modeled odds are lower for a one-unit feature increase / category contrast
+gender_Male,-0.12493592170770006,0.88255345329089,Lower modeled churn odds,0.12493592170770006,-11.744654670911004,Modeled odds are lower for a one-unit feature increase / category contrast
+Partner_Yes,-0.12012635150088603,0.8868083800682238,Lower modeled churn odds,0.12012635150088603,-11.319161993177618,Modeled odds are lower for a one-unit feature increase / category contrast
+OnlineBackup_Yes,-0.10874492753064677,0.8969591779141727,Lower modeled churn odds,0.10874492753064677,-10.304082208582733,Modeled odds are lower for a one-unit feature increase / category contrast
+PaymentMethod_Mailed check,-0.1068992900413953,0.898616168030437,Lower modeled churn odds,0.1068992900413953,-10.138383196956301,Modeled odds are lower for a one-unit feature increase / category contrast
+MultipleLines_No phone service,-0.08854258099043666,0.9152641370527677,Lower modeled churn odds,0.08854258099043666,-8.473586294723233,Modeled odds are lower for a one-unit feature increase / category contrast
+PhoneService_No,-0.08854258099043666,0.9152641370527677,Lower modeled churn odds,0.08854258099043666,-8.473586294723233,Modeled odds are lower for a one-unit feature increase / category contrast
+OnlineBackup_No,0.08458238975126028,1.0882625022153674,Higher modeled churn odds,0.08458238975126028,8.826250221536736,Modeled odds are higher for a one-unit feature increase / category contrast
+Contract_One year,-0.0789392274766639,0.9240960823893714,Lower modeled churn odds,0.0789392274766639,-7.590391761062865,Modeled odds are lower for a one-unit feature increase / category contrast
+MultipleLines_Yes,0.06468058190237089,1.0668182089129685,Higher modeled churn odds,0.06468058190237089,6.681820891296852,Modeled odds are higher for a one-unit feature increase / category contrast
+SeniorCitizen,0.057163710607427407,1.058829137768654,Higher modeled churn odds,0.057163710607427407,5.882913776865406,Modeled odds are higher for a one-unit feature increase / category contrast
+PaperlessBilling_Yes,0.0556065245895205,1.0571816269133134,Higher modeled churn odds,0.0556065245895205,5.718162691331341,Modeled odds are higher for a one-unit feature increase / category contrast
+Dependents_No,-0.030598330460532508,0.9698650601002886,Lower modeled churn odds,0.030598330460532508,-3.013493989971139,Modeled odds are lower for a one-unit feature increase / category contrast
+DeviceProtection_Yes,-0.024661042042175903,0.975640557118586,Lower modeled churn odds,0.024661042042175903,-2.4359442881414006,Modeled odds are lower for a one-unit feature increase / category contrast
+HasInternetService_Yes,-0.024162537779372526,0.97612703934193,Lower modeled churn odds,0.024162537779372526,-2.3872960658069986,Modeled odds are lower for a one-unit feature increase / category contrast
+DeviceProtection_No,0.0004985042627908033,1.0004986285366904,Higher modeled churn odds,0.0004985042627908033,0.04986285366903598,Modeled odds are higher for a one-unit feature increase / category contrast

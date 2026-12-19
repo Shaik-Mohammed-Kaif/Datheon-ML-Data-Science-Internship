@@ -1,0 +1,15 @@
+Feature,Category,Churn_Rate_Percent
+Contract,Month-to-month,42.70967741935484
+Contract,One year,11.269517990495586
+Contract,Two year,2.831858407079646
+InternetService,DSL,18.95910780669145
+InternetService,Fiber optic,41.89276485788114
+InternetService,No,7.404980340760157
+PaymentMethod,Bank transfer (automatic),16.709844559585495
+PaymentMethod,Credit card (automatic),15.243101182654403
+PaymentMethod,Electronic check,45.28541226215645
+PaymentMethod,Mailed check,19.106699751861044
+PaperlessBilling,No,16.33008356545961
+PaperlessBilling,Yes,33.565092304003834
+SeniorCitizen,0,23.606168446026096
+SeniorCitizen,1,41.68126094570928

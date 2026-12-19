@@ -1,0 +1,54 @@
+feature,importance
+Contract_Month-to-month,0.4017381361347188
+tenure,0.13417127863367512
+InternetService_Fiber optic,0.12666079514531434
+MonthlyCharges,0.0970954908859861
+TotalCharges,0.09515392245418072
+TechSupport_No,0.02678464184813844
+PaymentMethod_Electronic check,0.014993257766261443
+OnlineSecurity_No,0.013644492327283512
+PaperlessBilling_No,0.009684937884613248
+MultipleLines_No,0.009537944011345573
+OnlineBackup_No,0.009240949987729627
+SeniorCitizen,0.008896652759709692
+OnlineBackup_Yes,0.008154942613637804
+gender_Female,0.007607952530717677
+Dependents_No,0.007326727724065646
+PaymentMethod_Bank transfer (automatic),0.00488140540344722
+PaymentMethod_Mailed check,0.004852560735154123
+ServicesCount,0.004279154087437502
+StreamingMovies_No,0.003930117394209037
+PaymentMethod_Credit card (automatic),0.003922557913484374
+Partner_No,0.003761441666313642
+MultipleLines_Yes,0.0036806400925762264
+OnlineSecurity_No internet service,0.0
+MultipleLines_No phone service,0.0
+InternetService_DSL,0.0
+Partner_Yes,0.0
+Dependents_Yes,0.0
+PhoneService_No,0.0
+PhoneService_Yes,0.0
+gender_Male,0.0
+InternetService_No,0.0
+DeviceProtection_Yes,0.0
+TechSupport_No internet service,0.0
+OnlineBackup_No internet service,0.0
+DeviceProtection_No,0.0
+DeviceProtection_No internet service,0.0
+OnlineSecurity_Yes,0.0
+StreamingMovies_Yes,0.0
+StreamingMovies_No internet service,0.0
+StreamingTV_Yes,0.0
+StreamingTV_No internet service,0.0
+TechSupport_Yes,0.0
+StreamingTV_No,0.0
+Contract_Two year,0.0
+Contract_One year,0.0
+PaperlessBilling_Yes,0.0
+TenureGroup_0-12 months,0.0
+TenureGroup_13-24 months,0.0
+TenureGroup_25-48 months,0.0
+TenureGroup_49-60 months,0.0
+TenureGroup_60+ months,0.0
+HasInternetService_No,0.0
+HasInternetService_Yes,0.0

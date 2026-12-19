@@ -1,0 +1,13 @@
+artifact,exists,size_kb
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\PNG\01_training_class_counts.png,True,67.88
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\PNG\02_train_test_class_percentages.png,True,69.76
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\PNG\03_training_imbalance_ratio.png,True,40.55
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\Tables\01_training_class_distribution.csv,True,0.09
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\Tables\02_imbalance_ratio.csv,True,0.13
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\Tables\03_train_test_distribution.csv,True,0.17
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\Tables\04_majority_class_baseline_illustration.csv,True,0.1
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\Tables\05_balanced_class_weights.csv,True,0.1
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\Tables\06_imbalance_strategy_comparison.csv,True,0.5
+08_Reports_and_Visualizations\ML_Evaluation\Class_Imbalance\Tables\07_business_error_interpretation.csv,True,0.52
+09_Outputs\Aggregated_Reports\Class_Imbalance\imbalance_analysis_summary.json,True,0.64
+09_Outputs\Aggregated_Reports\Class_Imbalance\imbalance_analysis_summary.csv,True,0.5

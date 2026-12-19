@@ -1,0 +1,12 @@
+artifact,exists,size_kb
+01_Dataset\processed\ml_feature_engineered.csv,True,1080.36
+09_Outputs\Filtered_Datasets\X_train_raw.csv,True,785.62
+09_Outputs\Filtered_Datasets\X_test_raw.csv,True,196.89
+09_Outputs\Filtered_Datasets\y_train.csv,True,16.51
+09_Outputs\Filtered_Datasets\y_test.csv,True,4.13
+09_Outputs\Filtered_Datasets\X_train_encoded.csv,True,1609.21
+09_Outputs\Filtered_Datasets\X_test_encoded.csv,True,403.38
+07_Trained_Models\preprocessing_pipeline.joblib,True,7.95
+07_Trained_Models\feature_names.json,True,1.42
+07_Trained_Models\feature_columns.json,True,0.6
+07_Trained_Models\ml_preparation_metadata.json,True,1.84

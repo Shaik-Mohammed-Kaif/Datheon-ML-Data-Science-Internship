@@ -1,0 +1,36 @@
+{
+  "project": "DATHEON Customer Churn Intelligence",
+  "notebook": "03_Logistic_Regression_Baseline.ipynb",
+  "model": "Logistic Regression",
+  "evaluation_design": "Stratified holdout validation from training data + untouched final test",
+  "training_rows": 5634,
+  "holdout_fit_rows": 4507,
+  "holdout_validation_rows": 1127,
+  "test_rows": 1409,
+  "encoded_feature_count": 53,
+  "selected_threshold": 0.4,
+  "threshold_selection_rule": "Maximum holdout F1 across fixed candidate grid",
+  "test_set_used_for_tuning": false,
+  "resampling_performed": false,
+  "class_weight": null,
+  "holdout_metrics_selected_threshold": {
+    "partition": "Holdout validation \u2014 selected threshold",
+    "threshold": 0.4,
+    "accuracy": 0.8074534161490683,
+    "precision_churn": 0.6273291925465838,
+    "recall_churn": 0.6755852842809364,
+    "f1_churn": 0.6505636070853462,
+    "roc_auc": 0.8480199699481363,
+    "pr_auc_average_precision": 0.6710425949137315
+  },
+  "final_test_metrics": {
+    "partition": "Final untouched test",
+    "threshold": 0.4,
+    "accuracy": 0.7828246983676366,
+    "precision_churn": 0.580952380952381,
+    "recall_churn": 0.6524064171122995,
+    "f1_churn": 0.6146095717884131,
+    "roc_auc": 0.8424578263452945,
+    "pr_auc_average_precision": 0.6371829981366832
+  }
+}

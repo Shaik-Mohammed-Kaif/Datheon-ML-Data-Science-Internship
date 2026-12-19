@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+07_Trained_Models/*.joblib
+01_Dataset/raw/*.csv
+01_Dataset/processed/*.csv
+09_Outputs/*.csv

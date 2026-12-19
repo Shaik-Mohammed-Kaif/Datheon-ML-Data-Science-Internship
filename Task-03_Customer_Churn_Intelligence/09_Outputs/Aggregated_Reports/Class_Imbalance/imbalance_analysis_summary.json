@@ -1,0 +1,22 @@
+{
+  "project": "DATHEON Customer Churn Intelligence",
+  "notebook": "02_Imbalanced_Data_Analysis.ipynb",
+  "training_rows": 5634,
+  "test_rows": 1409,
+  "training_no_churn_count": 4139,
+  "training_churn_count": 1495,
+  "training_no_churn_pct": 73.4647,
+  "training_churn_pct": 26.5353,
+  "test_churn_pct_split_check_only": 26.5436,
+  "train_test_churn_percentage_point_difference": 0.0083,
+  "majority_class": 0,
+  "minority_class": 1,
+  "imbalance_ratio": 2.768562,
+  "balanced_class_weights": {
+    "0": 0.68059918,
+    "1": 1.88428094
+  },
+  "resampling_performed": false,
+  "classifier_trained": false,
+  "strategy_selected": null
+}

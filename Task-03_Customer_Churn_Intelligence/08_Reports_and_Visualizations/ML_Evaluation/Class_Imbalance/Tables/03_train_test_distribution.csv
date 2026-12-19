@@ -1,0 +1,5 @@
+partition,class_label,class_name,customer_count,percentage
+Training,0,No churn,4139,73.46
+Training,1,Churn,1495,26.54
+Test,0,No churn,1035,73.46
+Test,1,Churn,374,26.54

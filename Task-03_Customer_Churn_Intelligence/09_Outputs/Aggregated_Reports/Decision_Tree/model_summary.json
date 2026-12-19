@@ -1,0 +1,27 @@
+{
+  "project": "DATHEON Customer Churn Intelligence",
+  "notebook": "04_Decision_Tree_Model.ipynb",
+  "selected_candidate": "gini_ccp_alpha_0.0005878800869",
+  "selection_priority": "Highest holdout F1; ties prefer fewer leaves then shallower depth",
+  "selected_threshold": 0.25,
+  "tree_depth": 11,
+  "leaf_count": 46,
+  "training_rows": 5634,
+  "validation_rows": 1127,
+  "test_rows": 1409,
+  "feature_count": 53,
+  "test_set_used_for_tuning": false,
+  "resampling_performed": false,
+  "final_test_metrics": {
+    "partition": "Untouched final test",
+    "candidate": "gini_ccp_alpha_0.0005878800869",
+    "threshold": 0.25,
+    "accuracy": 0.7636621717530163,
+    "precision_churn": 0.5409181636726547,
+    "recall_churn": 0.7245989304812834,
+    "f1_churn": 0.6194285714285714,
+    "roc_auc": 0.8238652509752256,
+    "pr_auc_average_precision": 0.5921474226846547
+  },
+  "comparison_status": "Compared using Notebook 03 exported final test metrics."
+}

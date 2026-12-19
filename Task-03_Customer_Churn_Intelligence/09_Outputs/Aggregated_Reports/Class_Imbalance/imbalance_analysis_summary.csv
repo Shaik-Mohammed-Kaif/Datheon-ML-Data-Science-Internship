@@ -1,0 +1,2 @@
+project,notebook,training_rows,test_rows,training_no_churn_count,training_churn_count,training_no_churn_pct,training_churn_pct,test_churn_pct_split_check_only,train_test_churn_percentage_point_difference,majority_class,minority_class,imbalance_ratio,balanced_class_weights,resampling_performed,classifier_trained,strategy_selected
+DATHEON Customer Churn Intelligence,02_Imbalanced_Data_Analysis.ipynb,5634,1409,4139,1495,73.4647,26.5353,26.5436,0.0083,0,1,2.768562,"{'0': 0.68059918, '1': 1.88428094}",False,False,

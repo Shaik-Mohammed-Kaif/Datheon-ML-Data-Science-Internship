@@ -1,0 +1,2 @@
+partition,threshold,accuracy,precision_churn,recall_churn,f1_churn,roc_auc,pr_auc_average_precision
+Holdout validation — threshold 0.50,0.5,0.8207630878438332,0.7136563876651982,0.5418060200668896,0.6159695817490495,0.8480199699481363,0.6710425949137315

@@ -1,0 +1,4 @@
+column,missing_after_numeric_conversion,minimum,maximum
+tenure,0,0.0,72.0
+MonthlyCharges,0,18.25,118.75
+TotalCharges,0,0.0,8684.8

@@ -1,0 +1,54 @@
+encoded_feature,position
+SeniorCitizen,0
+tenure,1
+MonthlyCharges,2
+TotalCharges,3
+ServicesCount,4
+gender_Female,5
+gender_Male,6
+Partner_No,7
+Partner_Yes,8
+Dependents_No,9
+Dependents_Yes,10
+PhoneService_No,11
+PhoneService_Yes,12
+MultipleLines_No,13
+MultipleLines_No phone service,14
+MultipleLines_Yes,15
+InternetService_DSL,16
+InternetService_Fiber optic,17
+InternetService_No,18
+OnlineSecurity_No,19
+OnlineSecurity_No internet service,20
+OnlineSecurity_Yes,21
+OnlineBackup_No,22
+OnlineBackup_No internet service,23
+OnlineBackup_Yes,24
+DeviceProtection_No,25
+DeviceProtection_No internet service,26
+DeviceProtection_Yes,27
+TechSupport_No,28
+TechSupport_No internet service,29
+TechSupport_Yes,30
+StreamingTV_No,31
+StreamingTV_No internet service,32
+StreamingTV_Yes,33
+StreamingMovies_No,34
+StreamingMovies_No internet service,35
+StreamingMovies_Yes,36
+Contract_Month-to-month,37
+Contract_One year,38
+Contract_Two year,39
+PaperlessBilling_No,40
+PaperlessBilling_Yes,41
+PaymentMethod_Bank transfer (automatic),42
+PaymentMethod_Credit card (automatic),43
+PaymentMethod_Electronic check,44
+PaymentMethod_Mailed check,45
+TenureGroup_0-12 months,46
+TenureGroup_13-24 months,47
+TenureGroup_25-48 months,48
+TenureGroup_49-60 months,49
+TenureGroup_60+ months,50
+HasInternetService_No,51
+HasInternetService_Yes,52

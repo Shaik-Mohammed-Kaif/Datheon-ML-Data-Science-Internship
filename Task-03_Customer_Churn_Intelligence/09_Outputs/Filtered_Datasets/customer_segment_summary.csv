@@ -1,0 +1,8 @@
+Segment,Customer_Count
+All customers,7043
+Churned customers,1869
+Non-churned customers,5174
+New customers (1-12 months),2175
+High monthly charge (>= 90),1744
+Month-to-month churned,1655
+Long-tenure customers (>= 48 months),2303

@@ -1,0 +1,2 @@
+baseline_rule,accuracy,minority_class_recall,classifier_trained
+Always predict class 0,0.7346,0.0,False

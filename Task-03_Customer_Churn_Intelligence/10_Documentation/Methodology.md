@@ -1,0 +1,1 @@
+Preserve raw CSV; clean; perform EDA, aggregation, descriptive/inferential statistics; stratified split; fit preprocessing on training data; compare class weighting and SMOTE inside training pipelines; evaluate ROC-AUC, PR-AUC, precision, recall and F1.

@@ -1,0 +1,3 @@
+class_label,class_name,class_count,balanced_weight
+0,No churn,4139,0.680599
+1,Churn,1495,1.884281

@@ -1,0 +1,4 @@
+partition,rows,churn_pct
+Model fitting,4507,26.53649877967606
+Holdout validation,1127,26.53061224489796
+Untouched test,1409,26.54364797728886

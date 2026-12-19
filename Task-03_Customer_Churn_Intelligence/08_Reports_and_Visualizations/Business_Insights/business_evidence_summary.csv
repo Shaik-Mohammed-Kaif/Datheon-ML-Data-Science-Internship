@@ -1,0 +1,5 @@
+analysis,metric,value,interpretation
+Overall churn,Overall churn rate (%),26.536987079369588,Share of valid customer records marked Churn = Yes.
+Customer base,Total valid customers,7043.0,Unique customer IDs included in this analysis.
+Monthly-charge exposure,Sum of listed monthly charges for churned records,139130.85,Descriptive charge exposure; not verified lost revenue.
+Churned customer charges,Average monthly charges among churned records,74.44133226324237,Mean listed monthly charge for customers marked churned.
