@@ -36,18 +36,41 @@ jobs:
           mkdir -p public
           mkdir -p public/task-02
           mkdir -p public/task-02/reports
+          mkdir -p public/task-03
+          mkdir -p public/task-03/reports
 
+          # ==========================================
           # TASK 01 - IRIS CLASSIFICATION
+          # EXISTING DEPLOYMENT - UNCHANGED
+          # ==========================================
+
           cp "Task-01-Iris-Classification/Dashbord/app.html" public/index.html
           cp "Task-01-Iris-Classification/Dashbord/main.html" public/main.html
           cp "Task-01-Iris-Classification/Reports/deck.html" public/deck.html
 
-          # TASK 02 - REAL ESTATE INTELLIGENCE DASHBOARDS
+          # ==========================================
+          # TASK 02 - REAL ESTATE INTELLIGENCE
+          # EXISTING DEPLOYMENT - UNCHANGED
+          # ==========================================
+
           cp "Task-02-Real-Estate-Intelligence/dashboard/California_Housing_Market_Analytics_Dashboard.html" public/task-02/
           cp "Task-02-Real-Estate-Intelligence/dashboard/California_Housing_Market_Analytics_Predictions.html" public/task-02/
 
           # TASK 02 - PROJECT REPORT PRESENTATION
           cp "Task-02-Real-Estate-Intelligence/reports/deck.html" public/task-02/reports/deck.html
+
+          # ==========================================
+          # TASK 03 - CUSTOMER CHURN INTELLIGENCE
+          # WEB DASHBOARD & PREDICTION PAGES
+          # ==========================================
+
+          cp -R "Task-03_Customer_Churn_Intelligence/06_Streamlit_Applications/Web-Dash-Pred/." public/task-03/
+
+          # ==========================================
+          # TASK 03 - HTML PROJECT REPORT
+          # ==========================================
+
+          cp "Task-03_Customer_Churn_Intelligence/08_Reports_and_Visualizations/Deck.html" public/task-03/reports/Deck.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
