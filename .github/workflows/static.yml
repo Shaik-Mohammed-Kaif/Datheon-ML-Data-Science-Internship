@@ -81,51 +81,66 @@ jobs:
           WEB="$TASK3/06_Streamlit_Applications/Web-Dash-Pred"
           REPORT="$TASK3/08_Reports_and_Visualizations"
 
-          # Verify Task-03 source directories
+          # Verify source directories
           test -d "$WEB"
           test -d "$REPORT"
 
-          # Verify all four dashboard HTML files
+          # Verify source HTML files
           test -f "$WEB/index.html"
           test -f "$WEB/model.html"
           test -f "$WEB/Predictions.html"
           test -f "$WEB/Insights.html"
-
-          # Verify HTML project report
           test -f "$REPORT/Deck.html"
 
           # ==========================================
-          # TASK 03 - COPY COMPLETE WEB DASHBOARD
-          # Includes HTML, CSS, JS, images and assets
+          # COPY COMPLETE WEB DASHBOARD
+          # Includes CSS, JS, images and assets
           # ==========================================
 
           cp -R "$WEB/." public/task-03/
 
           # ==========================================
-          # TASK 03 - COPY HTML REPORT ONLY
-          # No PDF files
+          # NORMALIZE HTML FILENAMES
+          # Use lowercase URLs consistently
+          # ==========================================
+
+          cp "$WEB/Predictions.html" public/task-03/predictions.html
+          cp "$WEB/Insights.html" public/task-03/insights.html
+
+          # Remove uppercase duplicates from deployment
+          rm -f public/task-03/Predictions.html
+          rm -f public/task-03/Insights.html
+
+          # ==========================================
+          # COPY HTML PROJECT REPORT
+          # PDF IS NOT DEPLOYED
           # ==========================================
 
           cp "$REPORT/Deck.html" public/task-03/reports/Deck.html
 
           # ==========================================
-          # VERIFY FINAL DEPLOYMENT FILES
+          # VERIFY FINAL TASK 03 OUTPUT
           # ==========================================
 
           echo "=========================================="
-          echo "TASK 03 - DEPLOYMENT FILE VERIFICATION"
+          echo "TASK 03 - DEPLOYMENT VERIFICATION"
           echo "=========================================="
 
           test -f public/task-03/index.html
           test -f public/task-03/model.html
-          test -f public/task-03/Predictions.html
-          test -f public/task-03/Insights.html
+          test -f public/task-03/predictions.html
+          test -f public/task-03/insights.html
           test -f public/task-03/reports/Deck.html
 
-          find public/task-03 -type f | sort
+          echo ""
+          echo "DEPLOYED TASK 03 HTML FILES:"
+          find public/task-03 -type f -iname "*.html" | sort
+
+          echo ""
+          echo "TASK 03 HTML VERIFICATION SUCCESSFUL"
 
           echo "=========================================="
-          echo "ALL TASK 03 HTML FILES VERIFIED"
+          echo "ALL TASKS PREPARED SUCCESSFULLY"
           echo "=========================================="
 
       # ==========================================
