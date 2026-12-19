@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:07111F,45:123B55,100:0B1725&text=DATHEON&fontColor=F8FAFC&fontSize=65&fontAlignY=38&desc=CUSTOMER%20CHURN%20INTELLIGENCE%20PLATFORM&descAlignY=58&animation=fadeIn" width="100%" alt="DATHEON animated header"/>
 
@@ -21,6 +21,13 @@
 <br>
 
 [📂 Repository](https://github.com/Shaik-Mohammed-Kaif/Datheon-ML-Data-Science-Internship) ·
+[🚀 Live Streamlit Dashboard](https://datheon-churn-intelligence.streamlit.app/) ·
+[🤖 Live ML Predictions](https://churn-risk-predictions.streamlit.app/) ·
+[🌐 HTML Dashboard](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/) ·
+[📊 Model Analysis](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/model.html) ·
+[🔮 Predictions](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/predictions.html) ·
+[💡 Business Insights](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/insights.html) ·
+[📑 HTML Report Deck](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/reports/Deck.html) ·
 [📊 Task 03 Source Code](./) ·
 [📈 Analytics Dashboard](./06_Streamlit_Applications/) ·
 [🤖 Trained Models](./07_Trained_Models/)
@@ -62,6 +69,30 @@ Business Intelligence · Retention Insights · Interactive Dashboards
 </p>
 
 > **Important:** Churn prediction identifies statistical risk based on historical customer data. It does not guarantee that a customer will leave or that a retention intervention will succeed.
+
+---
+
+<h2 align="center">🚀 Live Project Links & Deployment Showcase</h2>
+
+<p align="center">
+Access the deployed DATHEON applications, interactive dashboards, prediction tools and project report.
+</p>
+
+<div align="center">
+
+| Application | Description | Live Link |
+|:---|:---|:---|
+| Streamlit Analytics Dashboard | Interactive customer churn analytics and report dashboard | [Open Dashboard](https://datheon-churn-intelligence.streamlit.app/) |
+| Streamlit ML Prediction App | Customer-level churn probability and risk prediction | [Open Prediction App](https://churn-risk-predictions.streamlit.app/) |
+| HTML Main Dashboard | Browser-based DATHEON analytics dashboard | [Open HTML Dashboard](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/) |
+| Model Analysis | Model evaluation and performance dashboard | [View Model Analysis](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/model.html) |
+| Customer Predictions | Interactive customer prediction page | [Open Predictions](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/predictions.html) |
+| Business Insights | Churn patterns and retention insights | [View Business Insights](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/insights.html) |
+| HTML Report Deck | Project report and visual presentation | [Open Report Deck](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/reports/Deck.html) |
+
+</div>
+
+> **Deployment note:** The two Streamlit URLs are the deployed application links. The GitHub Pages URLs follow the configured `task-03` deployment paths; availability depends on the latest GitHub Actions deployment completing successfully.
 
 ---
 
@@ -419,6 +450,8 @@ The project includes analytics and prediction applications designed to communica
 
 <h3 align="center">01 — Report Dashboard</h3>
 
+**Live applications:** [Streamlit Analytics Dashboard](https://datheon-churn-intelligence.streamlit.app/) · [HTML Main Dashboard](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/)
+
 **Purpose:** Present an executive-level view of customer churn and retention.
 
 Key components:
@@ -435,6 +468,8 @@ Key components:
 
 <h3 align="center">02 — Model Analysis</h3>
 
+**Live page:** [Open Model Analysis](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/model.html)
+
 **Purpose:** Explain and evaluate the machine learning models.
 
 Key components:
@@ -447,6 +482,8 @@ Key components:
 - Decision threshold interpretation
 
 <h3 align="center">03 — Customer Predictions</h3>
+
+**Live applications:** [Streamlit ML Prediction App](https://churn-risk-predictions.streamlit.app/) · [HTML Predictions Page](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/predictions.html)
 
 **Purpose:** Estimate churn probability for customer profiles.
 
@@ -462,6 +499,8 @@ Key components:
 - CSV export functionality
 
 <h3 align="center">04 — Business Insights</h3>
+
+**Live page:** [View Business Insights](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/insights.html)
 
 **Purpose:** Translate analytics into retention-oriented business understanding.
 
@@ -614,7 +653,7 @@ python -m pytest tests/
 | Python source code | `05_Python_Source/` |
 | Streamlit applications | `06_Streamlit_Applications/` |
 | Trained ML models | `07_Trained_Models/` |
-| Reports and visualizations | `08_Reports_and_Visualizations/` |
+| Reports and visualizations | `08_Reports_and_Visualizations/` · [Open HTML Report Deck](https://shaik-mohammed-kaif.github.io/Datheon-ML-Data-Science-Internship/task-03/reports/Deck.html) |
 | Generated outputs | `09_Outputs/` |
 | Project documentation | `10_Documentation/` |
 | Automated tests | `tests/` |
@@ -741,4 +780,4 @@ If you find this project useful, consider giving the repository a star.
 
 <sub>© S Mohammed Kaif | DATHEON Customer Churn Intelligence</sub>
 
-</div>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+</div>
