@@ -25,14 +25,27 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # ==========================================
+      # CHECKOUT REPOSITORY
+      # ==========================================
       - name: Checkout
         uses: actions/checkout@v4
 
+      # ==========================================
+      # CONFIGURE GITHUB PAGES
+      # ==========================================
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      # ==========================================
+      # PREPARE ALL HTML DEPLOYMENTS
+      # ==========================================
       - name: Prepare HTML
+        shell: bash
         run: |
+          set -euo pipefail
+
+          # Create deployment directories
           mkdir -p public
           mkdir -p public/task-02
           mkdir -p public/task-02/reports
@@ -54,29 +67,78 @@ jobs:
           # ==========================================
 
           cp "Task-02-Real-Estate-Intelligence/dashboard/California_Housing_Market_Analytics_Dashboard.html" public/task-02/
+
           cp "Task-02-Real-Estate-Intelligence/dashboard/California_Housing_Market_Analytics_Predictions.html" public/task-02/
 
-          # TASK 02 - PROJECT REPORT PRESENTATION
+          # TASK 02 - PROJECT REPORT
           cp "Task-02-Real-Estate-Intelligence/reports/deck.html" public/task-02/reports/deck.html
 
           # ==========================================
           # TASK 03 - CUSTOMER CHURN INTELLIGENCE
-          # WEB DASHBOARD & PREDICTION PAGES
           # ==========================================
 
-          cp -R "Task-03_Customer_Churn_Intelligence/06_Streamlit_Applications/Web-Dash-Pred/." public/task-03/
+          TASK3="Task-03_Customer_Churn_Intelligence"
+          WEB="$TASK3/06_Streamlit_Applications/Web-Dash-Pred"
+          REPORT="$TASK3/08_Reports_and_Visualizations"
+
+          # Verify Task-03 source directories
+          test -d "$WEB"
+          test -d "$REPORT"
+
+          # Verify all four dashboard HTML files
+          test -f "$WEB/index.html"
+          test -f "$WEB/model.html"
+          test -f "$WEB/Predictions.html"
+          test -f "$WEB/Insights.html"
+
+          # Verify HTML project report
+          test -f "$REPORT/Deck.html"
 
           # ==========================================
-          # TASK 03 - HTML PROJECT REPORT
+          # TASK 03 - COPY COMPLETE WEB DASHBOARD
+          # Includes HTML, CSS, JS, images and assets
           # ==========================================
 
-          cp "Task-03_Customer_Churn_Intelligence/08_Reports_and_Visualizations/Deck.html" public/task-03/reports/Deck.html
+          cp -R "$WEB/." public/task-03/
 
+          # ==========================================
+          # TASK 03 - COPY HTML REPORT ONLY
+          # No PDF files
+          # ==========================================
+
+          cp "$REPORT/Deck.html" public/task-03/reports/Deck.html
+
+          # ==========================================
+          # VERIFY FINAL DEPLOYMENT FILES
+          # ==========================================
+
+          echo "=========================================="
+          echo "TASK 03 - DEPLOYMENT FILE VERIFICATION"
+          echo "=========================================="
+
+          test -f public/task-03/index.html
+          test -f public/task-03/model.html
+          test -f public/task-03/Predictions.html
+          test -f public/task-03/Insights.html
+          test -f public/task-03/reports/Deck.html
+
+          find public/task-03 -type f | sort
+
+          echo "=========================================="
+          echo "ALL TASK 03 HTML FILES VERIFIED"
+          echo "=========================================="
+
+      # ==========================================
+      # UPLOAD GITHUB PAGES ARTIFACT
+      # ==========================================
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
 
+      # ==========================================
+      # DEPLOY TO GITHUB PAGES
+      # ==========================================
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
